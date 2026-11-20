@@ -1,0 +1,6637 @@
+{
+  "dragons": {
+    "filterLabel": "Dragon",
+    "size": 32,
+    "markers": [
+      {
+        "id": "dragon-1",
+        "x": 45451,
+        "y": 13250,
+        "z": 0,
+        "label": "Acutami",
+        "description": "Also known as Relerisstith in previous versions of the game and in the campaign."
+      },
+      {
+        "id": "dragon-2",
+        "x": 24888,
+        "y": 14616,
+        "z": 0,
+        "gameX": 3565,
+        "gameY": 3743,
+        "coordinateSource": "Sacred game script, documented in sacred-interactive-map issue #3",
+        "label": "D'Cay",
+        "description": null
+      },
+      {
+        "id": "dragon-3",
+        "x": 23273,
+        "y": 10034,
+        "z": 0,
+        "label": "Draconis Mortis",
+        "description": "This dragon is accessible either by going through caves or by jumping to the island."
+      },
+      {
+        "id": "dragon-4",
+        "x": 15779,
+        "y": 9150,
+        "z": 0,
+        "label": "Lorinor",
+        "description": null
+      },
+      {
+        "id": "dragon-5",
+        "x": 31845,
+        "y": 11695,
+        "z": 0,
+        "label": "Loromir",
+        "description": "This dragon is not hostile."
+      },
+      {
+        "id": "dragon-6",
+        "x": 9682,
+        "y": 11150,
+        "z": 0,
+        "label": "Sirithcam",
+        "description": null
+      },
+      {
+        "id": "dragon-7",
+        "x": 21800,
+        "y": 5246,
+        "z": 0,
+        "label": "Sisslith",
+        "description": null
+      },
+      {
+        "id": "dragon-8",
+        "x": 31950,
+        "y": 11088,
+        "z": 0,
+        "label": "Sssiliths",
+        "description": null
+      },
+      {
+        "id": "dragon-9",
+        "x": 15399,
+        "y": 7405,
+        "z": 0,
+        "label": "Frosttod",
+        "description": null
+      },
+      {
+        "id": "dragon-10",
+        "x": 15324,
+        "y": 7425,
+        "z": 0,
+        "label": "Winterstarre",
+        "description": null
+      }
+    ]
+  },
+  "portals": {
+    "filterLabel": "Portal",
+    "size": 32,
+    "markers": [
+      {
+        "id": "portal-1",
+        "portalBit": 12,
+        "x": 29192,
+        "y": 11620,
+        "z": 0,
+        "label": "Bellevue Portal",
+        "description": null
+      },
+      {
+        "id": "portal-2",
+        "portalBit": 0,
+        "x": 23940,
+        "y": 11394,
+        "z": 0,
+        "label": "Porto Vallum Portal",
+        "description": null
+      },
+      {
+        "id": "portal-3",
+        "portalBit": 1,
+        "x": 22016,
+        "y": 7160,
+        "z": 0,
+        "label": "Icecreek Pass Portal",
+        "description": null
+      },
+      {
+        "id": "portal-4",
+        "portalBit": 2,
+        "x": 18492,
+        "y": 13080,
+        "z": 0,
+        "label": "Fields of Urkuk Portal",
+        "description": null
+      },
+      {
+        "id": "portal-5",
+        "portalBit": 3,
+        "x": 19844,
+        "y": 8447,
+        "z": 0,
+        "label": "Timberton Portal",
+        "description": null
+      },
+      {
+        "id": "portal-6",
+        "portalBit": 4,
+        "x": 19055,
+        "y": 10707,
+        "z": 0,
+        "label": "Mascarell Portal",
+        "description": null
+      },
+      {
+        "id": "portal-7",
+        "portalBit": 5,
+        "x": 25240,
+        "y": 14174,
+        "z": 0,
+        "label": "Khorad-Nur Portal",
+        "description": null
+      },
+      {
+        "id": "portal-8",
+        "portalBit": 6,
+        "x": 27380,
+        "y": 8925,
+        "z": 0,
+        "label": "Braverock Castle Portal",
+        "description": null
+      },
+      {
+        "id": "portal-9",
+        "portalBit": 7,
+        "x": 25147,
+        "y": 5802,
+        "z": 0,
+        "label": "Monastery of the Seraphim Portal",
+        "description": null
+      },
+      {
+        "id": "portal-10",
+        "portalBit": 8,
+        "x": 29248,
+        "y": 10700,
+        "z": 0,
+        "label": "Hedgenton Portal",
+        "description": null
+      },
+      {
+        "id": "portal-11",
+        "portalBit": 9,
+        "x": 33177,
+        "y": 9370,
+        "z": 0,
+        "label": "Valley of Zhurag-Nar Portal",
+        "description": null
+      },
+      {
+        "id": "portal-12",
+        "portalBit": 10,
+        "x": 31815,
+        "y": 13135,
+        "z": 0,
+        "label": "Mystdale Castle Portal",
+        "description": null
+      },
+      {
+        "id": "portal-13",
+        "portalBit": 11,
+        "x": 34147,
+        "y": 14223,
+        "z": 0,
+        "label": "Shaddar-Nur Portal",
+        "description": null
+      },
+      {
+        "id": "portal-14",
+        "portalBit": 14,
+        "x": 26860,
+        "y": 6480,
+        "z": 0,
+        "label": "Dwarven Ruins Portal",
+        "description": null
+      },
+      {
+        "id": "portal-15",
+        "portalBit": 15,
+        "x": 25724,
+        "y": 4045,
+        "z": 0,
+        "label": "Purgatori Portal",
+        "description": null
+      },
+      {
+        "id": "portal-16",
+        "portalBit": 16,
+        "x": 24295,
+        "y": 2962,
+        "z": 0,
+        "label": "Embalmed Forest Portal",
+        "description": null
+      },
+      {
+        "id": "portal-17",
+        "portalBit": 17,
+        "x": 20203,
+        "y": 15448,
+        "z": 0,
+        "label": "Pirate Isles Portal",
+        "description": null
+      },
+      {
+        "id": "portal-18",
+        "portalBit": 18,
+        "x": 31782,
+        "y": 5296,
+        "z": 0,
+        "label": "Dryad Forest Portal",
+        "description": null
+      },
+      {
+        "id": "portal-19",
+        "portalBit": 19,
+        "x": 29483,
+        "y": 2989,
+        "z": 0,
+        "label": "Hell's Ridge Portal",
+        "description": null
+      },
+      {
+        "id": "portal-20",
+        "portalBit": 20,
+        "x": 17139,
+        "y": 4790,
+        "z": 0,
+        "label": "Valley of Tears Portal",
+        "description": null
+      }
+    ]
+  },
+  "quests": {
+    "filterLabel": "Side quests",
+    "size": 32,
+    "markers": [
+      {
+        "id": "quest-ahil-tar-1",
+        "x": 26028,
+        "y": 13500,
+        "z": 0,
+        "label": "The Agent's Message",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-ahil-tar-2",
+        "x": 26083,
+        "y": 13390,
+        "z": 0,
+        "label": "Collect Orc Rings",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-ahil-tar-3",
+        "x": 26141,
+        "y": 13468,
+        "z": 0,
+        "label": "Merely a Nightmare?",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-ahil-tar-4",
+        "x": 25936,
+        "y": 13464,
+        "z": 0,
+        "label": "The Riddle in the Desert",
+        "description": "The correct urn to choose during the quest is the one on the far right. This quest may potentially break other quests like \"The Painting\" or \"Whispers in the Wind\" in a way that they will no longer be able to be completed. There may be more affected quests so it is advised to leave this quest for later in the game.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-ahil-tar-5",
+        "x": 25948,
+        "y": 13423,
+        "z": 0,
+        "label": "Scout Post",
+        "description": "It's the first quest out of 4 quests from the commander.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-ahil-tar-6",
+        "x": 25968,
+        "y": 13423,
+        "z": 0,
+        "label": "Settlers of the Desert",
+        "description": "It's the second quest out of 4 quests from the commander.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-ahil-tar-7",
+        "x": 25948,
+        "y": 13443,
+        "z": 0,
+        "label": "The Lost Settlers",
+        "description": "It's the third quest out of 4 quests from the commander.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-ahil-tar-8",
+        "x": 25968,
+        "y": 13443,
+        "z": 0,
+        "label": "Evacuation",
+        "description": "It's the fourth quest out of 4 quests from the commander. You can later find the settlers in Bellevue, they will thank you but won't give any reward.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-alkazaba-1",
+        "x": 11302,
+        "y": 12995,
+        "z": 0,
+        "label": "Dragon Scale",
+        "description": "As a reward for this quest, you get a unique item Scale of a Dragon. The quest giver turns into a blacksmith after completing the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-alkazaba-2",
+        "x": 11064,
+        "y": 13024,
+        "z": 0,
+        "label": "Dragon Slayer",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-alkazaba-3",
+        "x": 10783,
+        "y": 13116,
+        "z": 0,
+        "label": "Egg Thief",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-alkazaba-4",
+        "x": 10569,
+        "y": 13173,
+        "z": 0,
+        "label": "Lonely Tears",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-alkazaba-5",
+        "x": 11426,
+        "y": 12850,
+        "z": 0,
+        "label": "The Missing Mother",
+        "description": "The quest giver is not marked with a white dot on the minimap.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-alkazaba-6",
+        "x": 16429,
+        "y": 12217,
+        "z": 0,
+        "label": "Runaway Virgin",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-alkazaba-7",
+        "x": 10823,
+        "y": 13215,
+        "z": 0,
+        "label": "The Stolen Chicken",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-alkazaba-8",
+        "x": 10548,
+        "y": 11500,
+        "z": 0,
+        "label": "Unintentional Visit",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-1",
+        "x": 28281,
+        "y": 11675,
+        "z": 0,
+        "label": "Abducted",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bellevue-2",
+        "x": 27902,
+        "y": 11929,
+        "z": 0,
+        "label": "The Absent-Minded Sister",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-3",
+        "x": 28077,
+        "y": 12275,
+        "z": 0,
+        "label": "Angling without Bait",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-4",
+        "x": 28814,
+        "y": 12400,
+        "z": 0,
+        "label": "Arogarn the Forest Ranger",
+        "description": "This quest needs to be completed first before the \"Arogarn's Sword\" quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bellevue-5",
+        "x": 29203,
+        "y": 11660,
+        "z": 0,
+        "label": "Burning Hatred",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-6",
+        "x": 29140,
+        "y": 11590,
+        "z": 0,
+        "label": "Messenger",
+        "description": "After completing the quest, you can go back to Sandra (the quest giver) to get additional reward which has a relatively high chance to be an item from the Icons set.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bellevue-7",
+        "x": 29017,
+        "y": 19942,
+        "z": 0,
+        "label": "Missing Son",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bellevue-8",
+        "x": 28984,
+        "y": 11787,
+        "z": 0,
+        "label": "Pay Book",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-9",
+        "x": 29156,
+        "y": 12053,
+        "z": 0,
+        "label": "Sheepless in Bellevue",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-10",
+        "x": 28409,
+        "y": 11461,
+        "z": 1,
+        "label": "Tangleweed",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-11",
+        "x": 28044,
+        "y": 11987,
+        "z": 0,
+        "label": "War Bear",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bellevue-12",
+        "x": 28879,
+        "y": 11771,
+        "z": 0,
+        "label": "Where is the Blacksmith?",
+        "description": "As a reward for this quest, you get a unique sword Hack. This is a pre-requisite quest before the third quest from the Unknown Warrior series, \"Jacquaire's Revenge\".",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bellevue-13",
+        "x": 29168,
+        "y": 11985,
+        "z": 0,
+        "label": "Wolf's Eyes",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-1",
+        "x": 27112,
+        "y": 9209,
+        "z": 0,
+        "label": "Ancarian Snow",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-2",
+        "x": 26782,
+        "y": 9097,
+        "z": 0,
+        "label": "An Officer and Gentleman",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-3",
+        "x": 26803,
+        "y": 9464,
+        "z": 0,
+        "label": "Arm of the Black Priest",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-4",
+        "x": 28093,
+        "y": 9417,
+        "z": 0,
+        "label": "The Axe of Galadius",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-braverock-5",
+        "x": 27537,
+        "y": 9465,
+        "z": 0,
+        "label": "Demon Food",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-6",
+        "x": 26657,
+        "y": 9064,
+        "z": 0,
+        "label": "Escort to the Thieves' District",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-7",
+        "x": 26799,
+        "y": 9412,
+        "z": 0,
+        "label": "Evil Fire Beasts",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-braverock-8",
+        "x": 27016,
+        "y": 9244,
+        "z": 0,
+        "label": "Goods Messenger",
+        "description": "The quest giver turns into a merchant after completing the quest, creating the so-called Bravemart.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-9",
+        "x": 27675,
+        "y": 9033,
+        "z": 1,
+        "label": "Jacquaire's Battle Uniform",
+        "description": "It's the second quest out of 3 quests from the Unknown Warrior series. Make sure to cross the bridge between Mascarell and Tyr-Fasul to spawn Jacquaire in Braverock.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-10",
+        "x": 27619,
+        "y": 8987,
+        "z": 0,
+        "label": "Law and Justice",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-11",
+        "x": 26766,
+        "y": 9285,
+        "z": 0,
+        "label": "Magical Thistle",
+        "description": "After completing the quest and talking to Tussock again, he's going to turn into a merchant. Doing \"Boris Richfield\" before this quest may result (especially when in single player) in a bug where Tussock is missing when trying to end the quest, causing it to be impossible to complete.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-12",
+        "x": 28165,
+        "y": 9258,
+        "z": 0,
+        "label": "Moca the Minotaur",
+        "description": "If you accept the minotaur's offer during the quest, he can later be used as a companion. When the region is at peace (after completing most side quests in the area), you can come back to him and he will join your party. If he dies, he becomes available to join again in the Bellevue garrison.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-braverock-13",
+        "x": 27244,
+        "y": 8952,
+        "z": 1,
+        "label": "Ornate Staff of Rituals",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-braverock-14",
+        "x": 27665,
+        "y": 8938,
+        "z": 0,
+        "label": "The Rescue of a Noble Lady",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-braverock-15",
+        "x": 26877,
+        "y": 9025,
+        "z": 0,
+        "label": "The Snow Hare",
+        "description": "The quest giver is not marked with a white dot on the minimap.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-braverock-16",
+        "x": 40436,
+        "y": 14426,
+        "z": 0,
+        "label": "The Tournament",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravesbury-1",
+        "x": 25596,
+        "y": 10386,
+        "z": 0,
+        "label": "Bah Spider!",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravesbury-2",
+        "x": 26155,
+        "y": 10454,
+        "z": 0,
+        "label": "Books of Faith",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bravesbury-3",
+        "x": 26065,
+        "y": 10344,
+        "z": 0,
+        "label": "Hunt for Poachers",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravesbury-4",
+        "x": 24664,
+        "y": 10416,
+        "z": 0,
+        "label": "The Plans of the Brotherhood",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravesbury-5",
+        "x": 26324,
+        "y": 10823,
+        "z": 0,
+        "label": "Rose Bush",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bravesbury-6",
+        "x": 26608,
+        "y": 10670,
+        "z": 1,
+        "label": "Shoemaker's Basics",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bravesbury-7",
+        "x": 25149,
+        "y": 10785,
+        "z": 0,
+        "label": "Terrible Crime",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravewall-1",
+        "x": 29452,
+        "y": 9008,
+        "z": 0,
+        "label": "Desecration",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-bravewall-2",
+        "x": 31446,
+        "y": 9474,
+        "z": 0,
+        "label": "Dreamer of Winters",
+        "description": "To spawn the quest giver, you have to walk through one of the entrances to Bravewall.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravewall-3",
+        "x": 29895,
+        "y": 8979,
+        "z": 0,
+        "label": "Ilim Zhurag-Thalir",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravewall-4",
+        "x": 29446,
+        "y": 9037,
+        "z": 0,
+        "label": "Kalim-Khor",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-bravewall-5",
+        "x": 29659,
+        "y": 9244,
+        "z": 0,
+        "label": "Terrorflux",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-crows-rock-1",
+        "x": 23259,
+        "y": 8462,
+        "z": 0,
+        "label": "Captain Pigface",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-crows-rock-2",
+        "x": 22861,
+        "y": 8486,
+        "z": 0,
+        "label": "Finding the Document of a Decree",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-crows-rock-3",
+        "x": 22114,
+        "y": 8663,
+        "z": 0,
+        "label": "The Gypsy Camp",
+        "description": "You need to wait for the quest giver to walk to the camp to be able to talk to her and finish the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-crows-rock-4",
+        "x": 23495,
+        "y": 8354,
+        "z": 0,
+        "label": "Helping the Poor",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-crows-rock-5",
+        "x": 22923,
+        "y": 8396,
+        "z": 0,
+        "label": "Inquisition Plans",
+        "description": "You need to walk around the edge of the fort to avoid being seen, otherwise the quest fails.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-crows-rock-6",
+        "x": 22687,
+        "y": 8558,
+        "z": 0,
+        "label": "Promenade",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-drakenden-1",
+        "x": 31163,
+        "y": 11447,
+        "z": 0,
+        "label": "Arogarn's Sword",
+        "description": "This quest is only available if you have already completed \"Arogarn the Forest Ranger\" in Bellevue.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-drakenden-2",
+        "x": 32273,
+        "y": 12085,
+        "z": 1,
+        "label": "Fishy Business",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-drakenden-3",
+        "x": 31497,
+        "y": 11952,
+        "z": 0,
+        "label": "From Crawlers to Copper",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-drakenden-4",
+        "x": 31899,
+        "y": 11925,
+        "z": 1,
+        "label": "Hell Spawn",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-drakenden-5",
+        "x": 31870,
+        "y": 11695,
+        "z": 0,
+        "label": "The Female Dragonslayer",
+        "description": "It's the first quest out of 3 quests from Loromir series.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-drakenden-6",
+        "x": 31845,
+        "y": 11720,
+        "z": 0,
+        "label": "Toothpick for a Dragon",
+        "description": "It's the second quest out of 3 quests from Loromir series.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-drakenden-7",
+        "x": 31870,
+        "y": 11720,
+        "z": 0,
+        "label": "Brother of the Dragon",
+        "description": "It's the third quest out of 3 quests from Loromir series. As a reward for this quest, you get a magic item Orbus Dracos.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-faeries-1",
+        "x": 20694,
+        "y": 9810,
+        "z": 1,
+        "label": "Evil Witch",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-faeries-2",
+        "x": 20538,
+        "y": 9671,
+        "z": 0,
+        "label": "Family Ties",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-faeries-3",
+        "x": 21044,
+        "y": 9857,
+        "z": 0,
+        "label": "Herd of Cattle",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-faeries-4",
+        "x": 20812,
+        "y": 9818,
+        "z": 0,
+        "label": "Poisoned Wells",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-faeries-5",
+        "x": 20863,
+        "y": 9752,
+        "z": 0,
+        "label": "Ronin",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-florentina-1",
+        "x": 21777,
+        "y": 10716,
+        "z": 0,
+        "label": "Children's Bugbear",
+        "description": "The quest giver is not marked with a white dot on the minimap.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-florentina-2",
+        "x": 21933,
+        "y": 10730,
+        "z": 1,
+        "label": "Florentina and the Thieves",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-florentina-3",
+        "x": 21810,
+        "y": 10526,
+        "z": 0,
+        "label": "Hunters of the Night",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-florentina-4",
+        "x": 22323,
+        "y": 10723,
+        "z": 0,
+        "label": "Ravenous Beasts",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-florentina-5",
+        "x": 21609,
+        "y": 10748,
+        "z": 0,
+        "label": "Sera Elander's Father",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-florentina-6",
+        "x": 21894,
+        "y": 10357,
+        "z": 0,
+        "label": "Whispers in the Wind",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-gloomoor-1",
+        "x": 34575,
+        "y": 11151,
+        "z": 0,
+        "label": "Antidote",
+        "description": "You need to kill Tarantula Medialis, not Tarantula Gravis like the NPC says.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-gloomoor-2",
+        "x": 34663,
+        "y": 10993,
+        "z": 1,
+        "label": "Reliquary Casket",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-gloomoor-3",
+        "x": 34536,
+        "y": 11137,
+        "z": 0,
+        "label": "Rescue Mission",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-gloomoor-4",
+        "x": 34288,
+        "y": 11613,
+        "z": 0,
+        "label": "The Eye of Hell",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-gloomoor-5",
+        "x": 34434,
+        "y": 10734,
+        "z": 0,
+        "label": "The Lich Lord",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-gloomoor-6",
+        "x": 43776,
+        "y": 14812,
+        "z": 0,
+        "label": "Panem et Circensis",
+        "description": "This is a pre-requisite quest to get to Azschabrag Swamps. In order to be able to get there, you need to win at least 5 rounds. The maximum number of rounds is 9.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-gloomoor-7",
+        "x": 34548,
+        "y": 11220,
+        "z": 0,
+        "label": "Tomb Raiders: Treasure Hunters Inc.",
+        "description": "It's the first quest out of 3 quests from Swamps of Azschabrag series. You need to win at least 5 rounds in the arena during \"Panem et Circensis\" beforehand. You will also need to pay 100.000 gold to start the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-gloomoor-8",
+        "x": 31389,
+        "y": 11052,
+        "z": 0,
+        "label": "The Forgotten Swamps of Azschabrag",
+        "description": "It's the second quest out of 3 quests from Swamps of Azschabrag series. It can only be completed after finishing the next quest, \"H'Runga'zz\".",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-gloomoor-9",
+        "x": 31580,
+        "y": 10573,
+        "z": 0,
+        "label": "H'Runga'zz",
+        "description": "It's the third quest out of 3 quests from Swamps of Azschabrag series. You need to accept Goblin's offer to successfully complete the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-1",
+        "x": 29094,
+        "y": 10757,
+        "z": 0,
+        "label": "Art Robbers",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-2",
+        "x": 29063,
+        "y": 11025,
+        "z": 0,
+        "label": "Assassins in the Family Crypt",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-3",
+        "x": 29027,
+        "y": 10812,
+        "z": 0,
+        "label": "Blockade Breaker of the Trade Embargo",
+        "description": "The quest giver turns into a blacksmith after completing the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-4",
+        "x": 29174,
+        "y": 10723,
+        "z": 1,
+        "label": "Dragon Lungs",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hedgenton-5",
+        "x": 28917,
+        "y": 10725,
+        "z": 0,
+        "label": "Excursion",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hedgenton-6",
+        "x": 28761,
+        "y": 10573,
+        "z": 0,
+        "label": "Exterminator",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hedgenton-7",
+        "x": 29062,
+        "y": 10535,
+        "z": 0,
+        "label": "Forbidden Love",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-8",
+        "x": 29265,
+        "y": 10526,
+        "z": 0,
+        "label": "Intruders",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hedgenton-9",
+        "x": 29282,
+        "y": 10567,
+        "z": 0,
+        "label": "Robber Baron",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-10",
+        "x": 30526,
+        "y": 10279,
+        "z": 0,
+        "label": "The Abducted Woman",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hedgenton-11",
+        "x": 29376,
+        "y": 10444,
+        "z": 0,
+        "label": "The Gallows of Hedgenton",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-hedgenton-12",
+        "x": 29067,
+        "y": 10722,
+        "z": 1,
+        "label": "The Testament",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-highmarsh-1",
+        "x": 33478,
+        "y": 10207,
+        "z": 0,
+        "label": "A Dish Eaten Cold",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-highmarsh-2",
+        "x": 33278,
+        "y": 9935,
+        "z": 1,
+        "label": "Missing Expedition",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-highmarsh-3",
+        "x": 33208,
+        "y": 9951,
+        "z": 0,
+        "label": "Mother's Powder Container",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-highmarsh-4",
+        "x": 32909,
+        "y": 10516,
+        "z": 0,
+        "label": "Skull Collector",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-highmarsh-5",
+        "x": 32939,
+        "y": 9818,
+        "z": 0,
+        "label": "The Lost Daughter",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-highmarsh-6",
+        "x": 33129,
+        "y": 10082,
+        "z": 1,
+        "label": "The Missing Pet",
+        "description": "The quest giver is not marked with a white dot on the minimap.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-highmarsh-7",
+        "x": 33228,
+        "y": 10026,
+        "z": 1,
+        "label": "Truffle Weed",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-khorad-1",
+        "x": 25040,
+        "y": 14264,
+        "z": 0,
+        "label": "The Scroll of Mhic'Dar-Mon",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-khorad-2",
+        "x": 25062,
+        "y": 14144,
+        "z": 0,
+        "label": "The Cowardly Dog",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-khorad-3",
+        "x": 25412,
+        "y": 14227,
+        "z": 0,
+        "label": "The Slaves of the Orcs",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-khorad-4",
+        "x": 26122,
+        "y": 15675,
+        "z": 0,
+        "label": "The Stranded Pirate",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-khorad-5",
+        "x": 24907,
+        "y": 14280,
+        "z": 0,
+        "label": "The Camp of the Undead",
+        "description": "This quest is only available during the campaign. You need to accept the gatekeeper's offer to get this quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mascarell-1",
+        "x": 18599,
+        "y": 9804,
+        "z": 0,
+        "label": "Boris Richfield",
+        "description": "Doing this quest may cause \"Magical Thistle\" to be impossible to complete (especially when in single player) due to a bug where the NPC disappears. In such case, make sure to complete \"Magical Thistle\" first.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mascarell-2",
+        "x": 18898,
+        "y": 10717,
+        "z": 0,
+        "label": "Groom on the Run",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mascarell-3",
+        "x": 19530,
+        "y": 10617,
+        "z": 0,
+        "label": "Lentil Liqueur",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-mascarell-4",
+        "x": 19355,
+        "y": 10635,
+        "z": 0,
+        "label": "Pony Express",
+        "description": "This quest is only available during the campaign after escorting Vilya to Tyr-Fasul and letting Shareefa open the portal to Ahil-Tar. The quest has a time limit (for instance, to get to the first destination you have about 90 seconds) so you will need to hurry up.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mascarell-5",
+        "x": 18832,
+        "y": 10689,
+        "z": 0,
+        "label": "Sneaking Around",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-mascarell-6",
+        "x": 19235,
+        "y": 10530,
+        "z": 0,
+        "label": "The Painting",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mascarell-7",
+        "x": 19182,
+        "y": 10339,
+        "z": 0,
+        "label": "The Stolen Gold",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-moorbrook-1",
+        "x": 34420,
+        "y": 12669,
+        "z": 0,
+        "label": "Accursed Ruins",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-moorbrook-2",
+        "x": 34447,
+        "y": 12750,
+        "z": 0,
+        "label": "The Narcotic Witch",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-moorbrook-3",
+        "x": 34374,
+        "y": 12397,
+        "z": 0,
+        "label": "Pure Water",
+        "description": "If you accepted the Rapso's offer, you can drink the antidote to get rid of the poison effect.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-moorbrook-4",
+        "x": 34486,
+        "y": 12752,
+        "z": 0,
+        "label": "Sore Head",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-moorbrook-5",
+        "x": 34567,
+        "y": 12429,
+        "z": 1,
+        "label": "Special Flavor",
+        "description": "Quest item name doesn't appear when using \"Alt\" key, it doesn't appear either when hovering over the item but the item is visible on the minimap as a yellow dot.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-moorbrook-6",
+        "x": 34064,
+        "y": 12967,
+        "z": 0,
+        "label": "The Spider Monster of Moorbrook",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-moorbrook-7",
+        "x": 34242,
+        "y": 12624,
+        "z": 0,
+        "label": "Whisky Supplier",
+        "description": "By doing \"Pure Water\" beforehand and collecting all 6 whiskey casks there, you can glitch the game and you will be able to sell them to any barman/innkeeper infinitely for 1k gold each - you won't be able to complete this quest though.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mystdale-1",
+        "x": 31341,
+        "y": 13554,
+        "z": 1,
+        "label": "Death to the Ogre Referee",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-mystdale-2",
+        "x": 31767,
+        "y": 13130,
+        "z": 0,
+        "label": "Eldritch Apparitions",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-mystdale-3",
+        "x": 32429,
+        "y": 13368,
+        "z": 0,
+        "label": "Finding Fyren",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-mystdale-4",
+        "x": 31825,
+        "y": 13263,
+        "z": 0,
+        "label": "Jacquaire's Revenge",
+        "description": "It's the third quest out of 3 quests from the Unknown Warrior series. You need to complete \"Where is the Blacksmith?\" in Bellevue beforehand. This is where Jacquaire typically is but you may need to walk around Mystdale to find him. As a reward for this quest, you get a unique sword The Finished Prototype of the Sword.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mystdale-5",
+        "x": 32086,
+        "y": 13599,
+        "z": 0,
+        "label": "The Lost Experimental Beings",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mystdale-6",
+        "x": 31668,
+        "y": 13516,
+        "z": 0,
+        "label": "The Regentium Silver Blossom",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-mystdale-7",
+        "x": 31716,
+        "y": 13582,
+        "z": 0,
+        "label": "Wrong Choice of Words",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-draco-2",
+        "x": 19786,
+        "y": 11214,
+        "z": 0,
+        "label": "Dancer of the Dead",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-draco-3",
+        "x": 19989,
+        "y": 11137,
+        "z": 1,
+        "label": "Death to the Brigands",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-draco-4",
+        "x": 20087,
+        "y": 11035,
+        "z": 0,
+        "label": "Love Token",
+        "description": "After completing the quest, the quest giver can be found in the Oasis of Ahil-Tar and you can talk to him to get a small reward.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-draco-5",
+        "x": 19864,
+        "y": 11136,
+        "z": 0,
+        "label": "Nucquam Astralis",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-draco-6",
+        "x": 19800,
+        "y": 11138,
+        "z": 0,
+        "label": "The Robber's Camp",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vallum-1",
+        "x": 23498,
+        "y": 11390,
+        "z": 0,
+        "label": "Cattle Rustlers",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vallum-2",
+        "x": 23575,
+        "y": 11560,
+        "z": 1,
+        "label": "The Favorite Shirt",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vallum-3",
+        "x": 21585,
+        "y": 17407,
+        "z": 0,
+        "label": "Hidden Merchant",
+        "description": "The quest giver turns into a merchant after completing the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vallum-4",
+        "x": 23986,
+        "y": 11563,
+        "z": 0,
+        "label": "The Lost Map",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vallum-5",
+        "x": 23724,
+        "y": 11556,
+        "z": 0,
+        "label": "The Medicine Bag",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vallum-6",
+        "x": 23365,
+        "y": 11764,
+        "z": 0,
+        "label": "Orcs!",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vallum-7",
+        "x": 23621,
+        "y": 11647,
+        "z": 0,
+        "label": "Orc Slayer",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vallum-8",
+        "x": 23820,
+        "y": 11462,
+        "z": 0,
+        "label": "Stolen Iron Bars",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-shaddar-1",
+        "x": 34296,
+        "y": 14477,
+        "z": 1,
+        "label": "Glubba-Jar",
+        "description": "This quest is only available during the campaign. The quest becomes available after getting the Element of Void. This quest ends on the bridge a bit before the quest marker.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-shires-1",
+        "x": 24083,
+        "y": 9406,
+        "z": 0,
+        "label": "Blackrobes",
+        "description": "Don't let the priests finish the ritual as this will cause the quest to fail.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-shires-2",
+        "x": 24408,
+        "y": 9465,
+        "z": 0,
+        "label": "Compromising Situation",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-shires-3",
+        "x": 24967,
+        "y": 9089,
+        "z": 1,
+        "label": "Dark Conjuration",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-shires-4",
+        "x": 24070,
+        "y": 9284,
+        "z": 0,
+        "label": "Poacher",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-shires-5",
+        "x": 24254,
+        "y": 9347,
+        "z": 0,
+        "label": "Rascals",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-silver-1",
+        "x": 27394,
+        "y": 11812,
+        "z": 0,
+        "label": "Adelina",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-silver-2",
+        "x": 27204,
+        "y": 12053,
+        "z": 0,
+        "label": "A Tragic Loss",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-silver-3",
+        "x": 27237,
+        "y": 11914,
+        "z": 0,
+        "label": "The Book of Wisdom",
+        "description": "The quest giver turns into a combo master after completing the quest.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-silver-4",
+        "x": 27299,
+        "y": 11909,
+        "z": 0,
+        "label": "Escort",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-silver-5",
+        "x": 27097,
+        "y": 11925,
+        "z": 1,
+        "label": "Evil Shamans",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-silver-6",
+        "x": 25569,
+        "y": 11563,
+        "z": 0,
+        "label": "Green Plague",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-silver-7",
+        "x": 26966,
+        "y": 12008,
+        "z": 0,
+        "label": "Salted Meat",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-silver-8",
+        "x": 27097,
+        "y": 11950,
+        "z": 0,
+        "label": "Shining Light",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-silver-9",
+        "x": 26952,
+        "y": 11522,
+        "z": 0,
+        "label": "The Thirsty Gravedigger",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-slaters-1",
+        "x": 22559,
+        "y": 7523,
+        "z": 0,
+        "label": "Abduction of the Women of Slater's Grave",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-slaters-2",
+        "x": 22368,
+        "y": 7519,
+        "z": 1,
+        "label": "Spring Water",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-slaters-3",
+        "x": 22531,
+        "y": 7466,
+        "z": 1,
+        "label": "The Axe Rock Splitter",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-slaters-4",
+        "x": 21702,
+        "y": 7851,
+        "z": 0,
+        "label": "The Merchant of Slater's Grave",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-slaters-5",
+        "x": 22550,
+        "y": 7496,
+        "z": 0,
+        "label": "The Outlaws of Slater's Grave",
+        "description": "As a reward for this quest, you get a unique sword Albion if you accept the Robert's offer.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-timberton-1",
+        "x": 19910,
+        "y": 8334,
+        "z": 0,
+        "label": "Blood Money",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-timberton-2",
+        "x": 19989,
+        "y": 8373,
+        "z": 0,
+        "label": "Hunting Blood Bears",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-timberton-3",
+        "x": 20011,
+        "y": 8253,
+        "z": 1,
+        "label": "Stone Sample",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-timberton-4",
+        "x": 19946,
+        "y": 8309,
+        "z": 0,
+        "label": "The Tree of Life",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-timberton-5",
+        "x": 20051,
+        "y": 8279,
+        "z": 0,
+        "label": "Traces of the Forest Rangers",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-timberton-6",
+        "x": 21284,
+        "y": 8661,
+        "z": 0,
+        "label": "Bounty Hunt",
+        "description": "This is not a quest that appears in the quest log and there are no quest markers on the in-game map. Check the wanted sign to see what is the next target and refer to \"Bounty Hunt Target\" markers on this map to help you find them. There are 21 targets and their order is random. After killing all targets, talk to Richford to get a unique amulet Ancarian Medal of Honor as well as 2 skill points and 2 attribute points.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fasul-1",
+        "x": 17330,
+        "y": 9380,
+        "z": 0,
+        "label": "Guard Wolf",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fasul-2",
+        "x": 17109,
+        "y": 9918,
+        "z": 0,
+        "label": "The Unknown Warrior",
+        "description": "It's the first quest out of 3 quests from the Unknown Warrior series. After completing the quest, make sure to cross the bridge between Mascarell and Tyr-Fasul to spawn Jacquaire in the next location in Braverock.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-fasul-3",
+        "x": 16898,
+        "y": 9337,
+        "z": 0,
+        "label": "The Plains of Tyr-Hadar",
+        "description": "You need to start this quest to be able to access Tyr-Hadar.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-fasul-4",
+        "x": 17458,
+        "y": 7647,
+        "z": 0,
+        "label": "Unexpected Aid",
+        "description": "This quest can only be started before killing all 3 priestesses in \"The Plains of Tyr-Hadar\".",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-fasul-5",
+        "x": 14957,
+        "y": 7293,
+        "z": 0,
+        "label": "Elven Lady from Tyr-Hadar",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-urkenburgh-1",
+        "x": 23889,
+        "y": 12464,
+        "z": 0,
+        "label": "Braggart?",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-urkenburgh-2",
+        "x": 23913,
+        "y": 12460,
+        "z": 0,
+        "label": "The Merchant's Message",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-wolfdale-1",
+        "x": 24742,
+        "y": 7549,
+        "z": 0,
+        "label": "Elven Art Robbery",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-wolfdale-2",
+        "x": 24391,
+        "y": 7383,
+        "z": 0,
+        "label": "Grandmother's Ring",
+        "description": "The quest giver is not marked with a white dot on the minimap.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-wolfdale-3",
+        "x": 24486,
+        "y": 7436,
+        "z": 0,
+        "label": "Missing Lumberjacks",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-wolfdale-4",
+        "x": 24319,
+        "y": 7431,
+        "z": 0,
+        "label": "Tax Collectors",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-wolfdale-5",
+        "x": 25344,
+        "y": 7975,
+        "z": 0,
+        "label": "The Search for Peace",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-wolfdale-6",
+        "x": 23929,
+        "y": 7650,
+        "z": 0,
+        "label": "Wolf's Blood",
+        "description": null,
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-zhurag-1",
+        "x": 40683,
+        "y": 10787,
+        "z": 0,
+        "label": "Buried Slaves",
+        "description": "To be able to start the quest, you need to kill nearby Guards and pick up the Cell Key.",
+        "isFromExpansion": false
+      },
+      {
+        "id": "quest-vot-1",
+        "x": 17119,
+        "y": 4773,
+        "z": 0,
+        "label": "The Book of Wisdom",
+        "description": "It's the fifth quest out of 5 quests from The Path to Becoming a True Warrior series. There is a cartoon at the end of this quest. As a reward for this quest, you get a unique weapon for Battle Mage, Book of Wisdom, as well as 2/4/6 skill and attribute points depending on how many guardians you kill at the exact same time.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-2",
+        "x": 1186,
+        "y": 12901,
+        "z": 0,
+        "label": "The Epidemic",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-3",
+        "x": 18478,
+        "y": 4950,
+        "z": 0,
+        "label": "The Imprisoned Thief",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-4",
+        "x": 17284,
+        "y": 5466,
+        "z": 0,
+        "label": "Looking for Bears",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-5",
+        "x": 17720,
+        "y": 6682,
+        "z": 0,
+        "label": "The Painter's Lock of Hair",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-6",
+        "x": 17720,
+        "y": 6586,
+        "z": 0,
+        "label": "Revolution",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-vot-7",
+        "x": 17082,
+        "y": 5372,
+        "z": 0,
+        "label": "Salvation of the Doomed",
+        "description": "The quest giver turns into a combo master and the other nearby NPC turns into a merchant after completing the quest.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-1",
+        "x": 26504,
+        "y": 6440,
+        "z": 0,
+        "label": "Arachnophobia",
+        "description": "You need to keep right while in the temple and keep left after leaving the temple, the quest can be replayed as many times as you want.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-2",
+        "x": 26450,
+        "y": 6905,
+        "z": 0,
+        "label": "The Dwarven Mine",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-3-1",
+        "x": 29810,
+        "y": 6891,
+        "z": 0,
+        "label": "Dwarven Treasure (1 of 4 starting locations)",
+        "description": "The quest begins after killing Extraordinary Demon and reading the note it drops. This is one of 4 locations where it may spawn. After reading the note, head to the Burial Chamber which is a cave located east from the Cemetery, just next to it.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-3-2",
+        "x": 27805,
+        "y": 7045,
+        "z": 0,
+        "label": "Dwarven Treasure (1 of 4 starting locations)",
+        "description": "The quest begins after killing Extraordinary Demon and reading the note it drops. This is one of 4 locations where it may spawn. After reading the note, head to the Burial Chamber which is a cave located east from the Cemetery, just next to it.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-3-3",
+        "x": 28352,
+        "y": 6358,
+        "z": 0,
+        "label": "Dwarven Treasure (1 of 4 starting locations)",
+        "description": "The quest begins after killing Extraordinary Demon and reading the note it drops. This is one of 4 locations where it may spawn. After reading the note, head to the Burial Chamber which is a cave located east from the Cemetery, just next to it.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-3-4",
+        "x": 29694,
+        "y": 6325,
+        "z": 0,
+        "label": "Dwarven Treasure (1 of 4 starting locations)",
+        "description": "The quest begins after killing Extraordinary Demon and reading the note it drops. This is one of 4 locations where it may spawn. After reading the note, head to the Burial Chamber which is a cave located east from the Cemetery, just next to it.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-4",
+        "x": 27595,
+        "y": 6402,
+        "z": 0,
+        "label": "Dwarven Uprising on the Cemetery",
+        "description": "Keep opening the graves and killing Dwarf Ghosts until the Dwarf King appears.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-5",
+        "x": 29355,
+        "y": 7110,
+        "z": 0,
+        "label": "The Squire",
+        "description": "It's the first quest out of 5 quests from The Path to Becoming a True Warrior series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dwarven-6",
+        "x": 26352,
+        "y": 6696,
+        "z": 0,
+        "label": "Valuable Giblets - Hornet / Battle of Powers - Hornet",
+        "description": "It's the first quest out of 3 (Valuable Giblets) or 4 (Battle of Powers) quests from the series. Gladiator, Battle Mage, Seraphim, Wood Elf and Dwarf get Valuable Giblets version of the series while Dark Elf, Daemon and Vampiress get Battle of Powers version. At the end of the quest, quickly click on the NPC while he's teleporting away to talk to him and immediately get to know his next location.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dryad-1",
+        "x": 49311,
+        "y": 12714,
+        "z": 0,
+        "label": "Conspirator's Reward",
+        "description": "It's the fourth quest out of 4 quests from Intrigues series which is only available for Dark Elf, Vampiress and Daemon. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dryad-2",
+        "x": 30309,
+        "y": 5969,
+        "z": 0,
+        "label": "The Hag in the Tree",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dryad-3",
+        "x": 31668,
+        "y": 5523,
+        "z": 0,
+        "label": "Hunting Druids",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-dryad-4",
+        "x": 32205,
+        "y": 5023,
+        "z": 0,
+        "label": "The Monster in the Forest",
+        "description": "It's the fourth quest out of 5 quests from The Path to Becoming a True Warrior series. You can only hurt the golem with Weapon of Legends from the previous quest, nothing else works.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-1",
+        "x": 26208,
+        "y": 3275,
+        "z": 0,
+        "label": "A New Leader",
+        "description": "It's the third quest out of 4 quests from Intrigues series which is only available for Dark Elf, Vampiress and Daemon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-2",
+        "x": 23345,
+        "y": 2586,
+        "z": 0,
+        "label": "Freedom for the Haduk",
+        "description": "This quest is only available for Gladiator, Battle Mage, Seraphim, Wood Elf and Dwarf. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-3",
+        "x": 23636,
+        "y": 3450,
+        "z": 0,
+        "label": "Fresh Meat",
+        "description": "This quest is only available for Dark Elf, Vampiress and Daemon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-4",
+        "x": 25614,
+        "y": 3193,
+        "z": 0,
+        "label": "Intrigues",
+        "description": "It's the first quest out of 4 quests from Intrigues series which is only available for Dark Elf, Vampiress and Daemon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-5",
+        "x": 25635,
+        "y": 3193,
+        "z": 0,
+        "label": "Messenger of Evil",
+        "description": "It's the second quest out of 4 quests from Intrigues series which is only available for Dark Elf, Vampiress and Daemon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-6",
+        "x": 24279,
+        "y": 3573,
+        "z": 1,
+        "label": "The Sacrificial Stone",
+        "description": "It's the fourth quest out of 4 quests from The Missing Brother series. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-embalmed-7",
+        "x": 22028,
+        "y": 4034,
+        "z": 0,
+        "label": "The Weapon of Legends",
+        "description": "It's the third quest out of 5 quests from The Path to Becoming a True Warrior series. You will need the Weapon of Legends to be able to complete the next quest from the series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-1",
+        "x": 26923,
+        "y": 5501,
+        "z": 1,
+        "label": "Desecrated Graves",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-2",
+        "x": 24108,
+        "y": 4676,
+        "z": 0,
+        "label": "For a Handful of Fools",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-3",
+        "x": 26777,
+        "y": 5380,
+        "z": 0,
+        "label": "Insect Blood for the Healer",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-4",
+        "x": 23583,
+        "y": 4708,
+        "z": 0,
+        "label": "The Master",
+        "description": "It's the second quest out of 5 quests from The Path to Becoming a True Warrior series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-5",
+        "x": 23853,
+        "y": 4303,
+        "z": 0,
+        "label": "The Swarm of Hornets",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-6",
+        "x": 23543,
+        "y": 4769,
+        "z": 0,
+        "label": "The Missing Brother",
+        "description": "It's the first quest out of 4 quests from The Missing Brother series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-7",
+        "x": 23565,
+        "y": 4769,
+        "z": 0,
+        "label": "The Seer",
+        "description": "It's the second quest out of 4 quests from The Missing Brother series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-8",
+        "x": 25156,
+        "y": 4717,
+        "z": 1,
+        "label": "Rescue Mission to the Nuk-Nuk",
+        "description": "It's the third quest out of 4 quests from The Missing Brother series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-9",
+        "x": 25143,
+        "y": 4737,
+        "z": 0,
+        "label": "Where is the Mother?",
+        "description": "It's the first quest out of 2 quests from Scared Child/Mother.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-10",
+        "x": 25134,
+        "y": 4761,
+        "z": 0,
+        "label": "Mokhva Blood",
+        "description": "It's the second quest out of 2 quests from Scared Child/Mother.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-fungi-11",
+        "x": 28173,
+        "y": 4935,
+        "z": 0,
+        "label": "Valuable Giblets - Mire Worm / Battle of Powers - Mire Worm",
+        "description": "It's the second quest out of 3 (Valuable Giblets) or 4 (Battle of Powers) quests from the series. Gladiator, Battle Mage, Seraphim, Wood Elf and Dwarf get Valuable Giblets version of the series while Dark Elf, Daemon and Vampiress get Battle of Powers version. At the end of the quest, quickly click on the NPC while he's teleporting away to talk to him and immediately get to know his next location.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-naguali-1",
+        "x": 21192,
+        "y": 14317,
+        "z": 0,
+        "label": "A Brother in Need",
+        "description": "It's the first quest out of 2 quests from A Brother in Need series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-naguali-2",
+        "x": 21216,
+        "y": 12529,
+        "z": 0,
+        "label": "An Eerie Graveyard",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-naguali-3",
+        "x": 20977,
+        "y": 12376,
+        "z": 0,
+        "label": "Escort to the South",
+        "description": "The quest giver turns into a merchant after completing the quest.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-naguali-4",
+        "x": 21139,
+        "y": 12688,
+        "z": 0,
+        "label": "The Missing Child",
+        "description": "It's the first quest out of 2 quests from the mother. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-naguali-5",
+        "x": 21160,
+        "y": 12688,
+        "z": 0,
+        "label": "Scorpion Poison",
+        "description": "It's the second quest out of 2 quests from the mother.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-1",
+        "x": 19153,
+        "y": 16250,
+        "z": 0,
+        "label": "Abducted",
+        "description": "The quest is triggered after picking up the note from the ground. After this, the quest giver appears next to you.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-2",
+        "x": 20166,
+        "y": 15312,
+        "z": 1,
+        "label": "Death to the Dead",
+        "description": "It's the second quest out of 2 quests from A Brother in Need series.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-3",
+        "x": 20190,
+        "y": 15308,
+        "z": 1,
+        "label": "Pirate Treasures",
+        "description": "This quest is only available for Daemon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-4",
+        "x": 20524,
+        "y": 15921,
+        "z": 1,
+        "label": "Remembrance",
+        "description": "This quest is only available during the campaign. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-5",
+        "x": 20190,
+        "y": 15288,
+        "z": 1,
+        "label": "New Potions",
+        "description": "This quest is only available during the campaign. It's the first quest out of 2 quests from Jab. Quest item name doesn't appear when using \"Alt\" key, it doesn't appear either when hovering over the item but the item is visible on the minimap as a yellow dot.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-6",
+        "x": 20210,
+        "y": 15288,
+        "z": 1,
+        "label": "Crab Cocktail",
+        "description": "This quest is only available during the campaign. It's the second quest out of 2 quests from Jab.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-7",
+        "x": 20442,
+        "y": 15550,
+        "z": 0,
+        "label": "Sebastian's Instruments",
+        "description": "This quest is only available during the campaign. It's the first quest out of 3 quests from Sebastian.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-8",
+        "x": 20463,
+        "y": 15550,
+        "z": 0,
+        "label": "Rum for the Binge",
+        "description": "This quest is only available during the campaign. It's the second quest out of 3 quests from Sebastian.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-pirate-9",
+        "x": 20442,
+        "y": 15571,
+        "z": 0,
+        "label": "Pirate's Binge",
+        "description": "This quest is only available during the campaign. It's the third quest out of 3 quests from Sebastian.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-1",
+        "x": 26040,
+        "y": 3893,
+        "z": 3,
+        "label": "The Farmer's First Prank",
+        "description": "The quest giver is not marked with a white dot on the minimap. As a reward for this quest, you get 1 skill point and 1 attribute point. To spawn the NPCs for this quest, you need to walk through the south-western end of the bridge.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-2",
+        "x": 25173,
+        "y": 3977,
+        "z": 0,
+        "label": "Free the Slaves",
+        "description": "This is not a quest that appears in the quest log. Kill all Mokhva guards and speak to the Haduk. As a reward for this quest, you get 1 skill point.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-3",
+        "x": 25795,
+        "y": 4043,
+        "z": 0,
+        "label": "Localization Spell",
+        "description": null,
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-4",
+        "x": 26824,
+        "y": 4024,
+        "z": 0,
+        "label": "Valuable Giblets - Insect Larva / Battle of Powers - Insect Larva",
+        "description": "It's the third quest out of 3 (Valuable Giblets) or 4 (Battle of Powers) quests from the series. Gladiator, Battle Mage, Seraphim, Wood Elf and Dwarf get Valuable Giblets version of the series while Dark Elf, Daemon and Vampiress get Battle of Powers version. In case of Valuable Giblets, the quest giver turns into a merchant after completing the quest.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-5",
+        "x": 26845,
+        "y": 4024,
+        "z": 0,
+        "label": "Battle of Powers - Never Trust a Demon",
+        "description": "It's the fourth quest out of 4 quests from the Battle of Powers series. This quest is only available for Dark Elf, Daemon and Vampiress. The third Mokhva that you need to kill in this quest, Teppic, can be found in Dwarven Ruins where the first quest (\"Battle of Powers - Hornet\") from this series started.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-6",
+        "x": 26190,
+        "y": 4177,
+        "z": 0,
+        "label": "Cookies for the Marquis",
+        "description": "You need to complete \"A Demon Called Mirkon\" subquest before being able to complete this one.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-7",
+        "x": 26542,
+        "y": 3995,
+        "z": 0,
+        "label": "A Demon Called Mirkon",
+        "description": "This is a subquest from \"Cookies for the Marquis\", will start another subquest \"Mirkon\" if you accept to help him.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-purgatori-8",
+        "x": 27786,
+        "y": 4007,
+        "z": 0,
+        "label": "Mirkon",
+        "description": "This is a subquest from \"A Demon Called Mirkon\", which starts if you accept to help Mirkon.",
+        "isFromExpansion": true
+      },
+      {
+        "id": "quest-hells-1",
+        "x": 29523,
+        "y": 3002,
+        "z": 0,
+        "label": "Terror Heads",
+        "description": null,
+        "isFromExpansion": true
+      }
+    ]
+  },
+  "chests": {
+    "filterLabel": "Personal Stash",
+    "size": 32,
+    "markers": [
+      {
+        "id": "stash-1",
+        "x": 23990,
+        "y": 2974,
+        "z": 0,
+        "label": "Garema Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-2",
+        "x": 29063,
+        "y": 3161,
+        "z": 0,
+        "label": "Shaddar-Sub Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-3",
+        "x": 26140,
+        "y": 4207,
+        "z": 0,
+        "label": "Purgatori Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-4",
+        "x": 17175,
+        "y": 5342,
+        "z": 0,
+        "label": "Darkwood Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-5",
+        "x": 27082,
+        "y": 5454,
+        "z": 0,
+        "label": "Fungi Hillock Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-6",
+        "x": 31920,
+        "y": 5500,
+        "z": 0,
+        "label": "Esotopia Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-7",
+        "x": 26615,
+        "y": 6518,
+        "z": 0,
+        "label": "Dwarven Ruins Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-8",
+        "x": 29800,
+        "y": 7090,
+        "z": 0,
+        "label": "Dwarven Ruins Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-9",
+        "x": 24010,
+        "y": 6329,
+        "z": 0,
+        "label": "Monastery of the Seraphim Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-10",
+        "x": 16158,
+        "y": 8048,
+        "z": 0,
+        "label": "Tyr-Hadar Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-11",
+        "x": 20040,
+        "y": 8306,
+        "z": 0,
+        "label": "Timberton Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-12",
+        "x": 22580,
+        "y": 7523,
+        "z": 0,
+        "label": "Slater's Grave Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-13",
+        "x": 24359,
+        "y": 7454,
+        "z": 0,
+        "label": "Wolfdale Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-14",
+        "x": 23130,
+        "y": 8600,
+        "z": 0,
+        "label": "Crow's Rock Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-15",
+        "x": 17340,
+        "y": 9360,
+        "z": 0,
+        "label": "Tyr-Fasul Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-16",
+        "x": 19449,
+        "y": 10545,
+        "z": 0,
+        "label": "Mascarell Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-17",
+        "x": 20845,
+        "y": 9830,
+        "z": 0,
+        "label": "Faeries Crossing Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-18",
+        "x": 20148,
+        "y": 11213,
+        "z": 0,
+        "label": "Porto Draco Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-19",
+        "x": 21784,
+        "y": 10741,
+        "z": 0,
+        "label": "Florentina Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-20",
+        "x": 23560,
+        "y": 11600,
+        "z": 0,
+        "label": "Porto Vallum Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-21",
+        "x": 24123,
+        "y": 9383,
+        "z": 0,
+        "label": "Shire's Pen Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-22",
+        "x": 27140,
+        "y": 9287,
+        "z": 0,
+        "label": "Braverock Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-23",
+        "x": 29684,
+        "y": 9095,
+        "z": 0,
+        "label": "Bravewall Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-24",
+        "x": 29182,
+        "y": 10571,
+        "z": 0,
+        "label": "Hedgenton Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-25",
+        "x": 26318,
+        "y": 10721,
+        "z": 0,
+        "label": "Bravesbury Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-26",
+        "x": 25572,
+        "y": 11548,
+        "z": 0,
+        "label": "Silver Creek Outpost Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-27",
+        "x": 27270,
+        "y": 11928,
+        "z": 0,
+        "label": "Silver Creek Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-28",
+        "x": 27155,
+        "y": 12219,
+        "z": 0,
+        "label": "Haven Isle Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-29",
+        "x": 28997,
+        "y": 12037,
+        "z": 0,
+        "label": "Bellevue Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-30",
+        "x": 33079,
+        "y": 9988,
+        "z": 0,
+        "label": "Highmarsh Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-31",
+        "x": 34918,
+        "y": 11004,
+        "z": 0,
+        "label": "Gloomoor Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-32",
+        "x": 31914,
+        "y": 11987,
+        "z": 0,
+        "label": "Drakenden Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-33",
+        "x": 34382,
+        "y": 12682,
+        "z": 0,
+        "label": "Moorbrook Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-34",
+        "x": 31622,
+        "y": 13395,
+        "z": 0,
+        "label": "Mystdale Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-35",
+        "x": 21210,
+        "y": 12649,
+        "z": 0,
+        "label": "N'Aguali Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-36",
+        "x": 23763,
+        "y": 12555,
+        "z": 0,
+        "label": "Urkenburgh Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-37",
+        "x": 26085,
+        "y": 13472,
+        "z": 0,
+        "label": "Oasis of Ahil-Tar Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-38",
+        "x": 28522,
+        "y": 13544,
+        "z": 0,
+        "label": "Kahari Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-39",
+        "x": 26928,
+        "y": 14421,
+        "z": 0,
+        "label": "Aish-Jadar Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-40",
+        "x": 25082,
+        "y": 14222,
+        "z": 0,
+        "label": "Khorad-Nur Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-41",
+        "x": 22299,
+        "y": 14721,
+        "z": 0,
+        "label": "Nomad-Nur Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-42",
+        "x": 20489,
+        "y": 15360,
+        "z": 0,
+        "label": "Pirate Island Personal Stash",
+        "description": null
+      },
+      {
+        "id": "stash-43",
+        "x": 11425,
+        "y": 12850,
+        "z": 0,
+        "label": "Alkazaba Noc Draco Personal Stash",
+        "description": null
+      }
+    ]
+  },
+  "bountyHunt": {
+    "filterLabel": "Bounty Hunt Target",
+    "size": 32,
+    "markers": [
+      {
+        "id": "target-1",
+        "x": 30320,
+        "y": 10780,
+        "z": 0,
+        "label": "Athurion, Dark Elf warrior",
+        "description": null
+      },
+      {
+        "id": "target-2",
+        "x": 24900,
+        "y": 11020,
+        "z": 0,
+        "label": "Azathot, Minotaur",
+        "description": null
+      },
+      {
+        "id": "target-3",
+        "x": 35319,
+        "y": 12441,
+        "z": 0,
+        "label": "Baltasar, Goblin shaman",
+        "description": null
+      },
+      {
+        "id": "target-4",
+        "x": 20230,
+        "y": 10255,
+        "z": 0,
+        "label": "Bogomir, Outlaw",
+        "description": null
+      },
+      {
+        "id": "target-5",
+        "x": 24920,
+        "y": 7632,
+        "z": 0,
+        "label": "Boris, Sakkara Priest",
+        "description": null
+      },
+      {
+        "id": "target-6",
+        "x": 19968,
+        "y": 11457,
+        "z": 0,
+        "label": "Calisto, Female cutpurse",
+        "description": null
+      },
+      {
+        "id": "target-7",
+        "x": 28247,
+        "y": 11900,
+        "z": 0,
+        "label": "Darkeagle, Scoundrel",
+        "description": null
+      },
+      {
+        "id": "target-8",
+        "x": 21494,
+        "y": 9865,
+        "z": 0,
+        "label": "Exp. Creature VXIII, Black magician",
+        "description": null
+      },
+      {
+        "id": "target-9",
+        "x": 23854,
+        "y": 11225,
+        "z": 0,
+        "label": "Gilbert, Orc leader",
+        "description": null
+      },
+      {
+        "id": "target-10",
+        "x": 20727,
+        "y": 7879,
+        "z": 0,
+        "label": "Gul Har, Female Elf",
+        "description": null
+      },
+      {
+        "id": "target-11",
+        "x": 34559,
+        "y": 11722,
+        "z": 0,
+        "label": "Hator, Sakkara Priest",
+        "description": null
+      },
+      {
+        "id": "target-12",
+        "x": 32875,
+        "y": 9693,
+        "z": 0,
+        "label": "Hatuni, Troll",
+        "description": null
+      },
+      {
+        "id": "target-13",
+        "x": 32399,
+        "y": 13360,
+        "z": 0,
+        "label": "Hinsch, Magician",
+        "description": null
+      },
+      {
+        "id": "target-14",
+        "x": 23053,
+        "y": 10843,
+        "z": 0,
+        "label": "Homer, Orc shaman",
+        "description": null
+      },
+      {
+        "id": "target-15",
+        "x": 26693,
+        "y": 10914,
+        "z": 0,
+        "label": "Kaspar, Sakkara Priest",
+        "description": null
+      },
+      {
+        "id": "target-16",
+        "x": 26127,
+        "y": 9003,
+        "z": 0,
+        "label": "Laoshi, Deserter of DeMordrey's Guard",
+        "description": null
+      },
+      {
+        "id": "target-17",
+        "x": 24343,
+        "y": 9463,
+        "z": 1,
+        "label": "L.S.P., Nasty robber",
+        "description": null
+      },
+      {
+        "id": "target-18",
+        "x": 32258,
+        "y": 12118,
+        "z": 0,
+        "label": "Robin, Deranged magician",
+        "description": null
+      },
+      {
+        "id": "target-19",
+        "x": 23517,
+        "y": 8358,
+        "z": 0,
+        "label": "Simba, Diabolical witch",
+        "description": null
+      },
+      {
+        "id": "target-20",
+        "x": 21379,
+        "y": 7952,
+        "z": 0,
+        "label": "Theharenod, Ronin",
+        "description": null
+      },
+      {
+        "id": "target-21",
+        "x": 29433,
+        "y": 9693,
+        "z": 0,
+        "label": "T'Man, Dark Elf",
+        "description": null
+      }
+    ]
+  },
+  "regionBoss": {
+    "filterLabel": "Region Bosses",
+    "size": 32,
+    "markers": [
+      {
+        "id": "region-1",
+        "x": 27427,
+        "y": 11175,
+        "z": 0,
+        "label": "Southern Core Region Bosses",
+        "description": "6501 kills required. 2x Acutami, 2x Lorinor."
+      },
+      {
+        "id": "region-2",
+        "x": 19191,
+        "y": 7939,
+        "z": 0,
+        "label": "Northern Core Region Bosses",
+        "description": "6501 kills required. 1x Acutami, 1x Stygian Eldar, 2x Dryad Huntress, 1x Dryad Druid."
+      },
+      {
+        "id": "region-3",
+        "x": 30570,
+        "y": 14889,
+        "z": 0,
+        "label": "Desert Region Bosses",
+        "description": "7501 kills required. 2x Sirithicam, 2x D'Cay, 2x Crab Queen."
+      },
+      {
+        "id": "region-4",
+        "x": 31242,
+        "y": 13439,
+        "z": 0,
+        "label": "Swamp Region Bosses",
+        "description": "4501 kills required. 1x Acutami, 3x Mountain Giant, 1x Giant Burning Arachnid, 1x H'Runga'zz."
+      },
+      {
+        "id": "region-5",
+        "x": 10990,
+        "y": 13240,
+        "z": 0,
+        "label": "Lava Region Bosses",
+        "description": "4501 kills required. 2x Anducar Elite Guard, 4x Demon Lord."
+      },
+      {
+        "id": "region-6",
+        "x": 38362,
+        "y": 13424,
+        "z": 0,
+        "label": "Shaddar-Nur Region Bosses",
+        "description": "2501 kills required. 2x Sakkara Demon, 2x Demon Lord, 2x Sakkara Priest."
+      },
+      {
+        "id": "region-7",
+        "x": 20429,
+        "y": 20072,
+        "z": 0,
+        "label": "Northern Region Bosses",
+        "description": "5501 kills required. 2x Cerebropod, 2x Demon Lord, 2x Insect Larva Queen."
+      },
+      {
+        "id": "region-8",
+        "x": 18778,
+        "y": 4553,
+        "z": 0,
+        "label": "Lower Underworld Region Bosses",
+        "description": "6501 kills required. 1x Acutami, 3x Anducar's Elite Guard, 2x Cerebropod."
+      },
+      {
+        "id": "region-9",
+        "x": 28376,
+        "y": 5422,
+        "z": 0,
+        "label": "Upper Underworld Region Bosses (first group)",
+        "description": "6501 kills required. 1x D'Cay, 1x Skeleton Mage, 2x Nuk-Nuk Champion. This is 1 of 2 boss groups that you need to kill to successfully clear the region."
+      },
+      {
+        "id": "region-10",
+        "x": 18237,
+        "y": 15145,
+        "z": 0,
+        "label": "Upper Underworld Region Bosses (second group)",
+        "description": "6501 kills required. 1x Sirithcam, 1x Lorinor, 2x Karissall, 2x Dryad Druid. This is 1 of 2 boss groups that you need to kill to successfully clear the region. This group doesn't appear on your map and you can only get to the island with Daemon."
+      }
+    ]
+  },
+  "caves": {
+    "filterLabel": "Cave Entrance",
+    "size": 32,
+    "markers": [
+      {
+        "id": "cave-hells-ridge-1",
+        "x": 29096,
+        "y": 3170,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-1-inside"
+      },
+      {
+        "id": "cave-hells-ridge-1-inside",
+        "x": 26789,
+        "y": 23330,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-1"
+      },
+      {
+        "id": "cave-hells-ridge-2",
+        "x": 25571,
+        "y": 1380,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-2-inside"
+      },
+      {
+        "id": "cave-hells-ridge-2-inside",
+        "x": 23679,
+        "y": 22073,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-2"
+      },
+      {
+        "id": "cave-hells-ridge-3",
+        "x": 29317,
+        "y": 3207,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-3-inside"
+      },
+      {
+        "id": "cave-hells-ridge-3-inside",
+        "x": 14226,
+        "y": 6140,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-hells-ridge-3"
+      },
+      {
+        "id": "cave-vot-1",
+        "x": 19558,
+        "y": 5787,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-1-inside"
+      },
+      {
+        "id": "cave-vot-1-inside",
+        "x": 1141,
+        "y": 12944,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-1"
+      },
+      {
+        "id": "cave-vot-2",
+        "x": 17380,
+        "y": 4661,
+        "z": 0,
+        "label": "Bear Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-2-inside"
+      },
+      {
+        "id": "cave-vot-2-inside",
+        "x": 9582,
+        "y": 16185,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-2"
+      },
+      {
+        "id": "cave-vot-3",
+        "x": 17376,
+        "y": 6792,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-3-inside"
+      },
+      {
+        "id": "cave-vot-3-inside",
+        "x": 24681,
+        "y": 21313,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-3"
+      },
+      {
+        "id": "cave-vot-4",
+        "x": 18102,
+        "y": 4597,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-vot-4-inside"
+      },
+      {
+        "id": "cave-vot-4-inside",
+        "x": 30058,
+        "y": 22053,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "This cave is glitched on the map and appears to be cut out but it can be safely explored in game.",
+        "linkedMarkerId": "cave-vot-4"
+      },
+      {
+        "id": "cave-dryad-1",
+        "x": 32254,
+        "y": 5428,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-1-inside"
+      },
+      {
+        "id": "cave-dryad-1-inside",
+        "x": 9084,
+        "y": 12409,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-1"
+      },
+      {
+        "id": "cave-dryad-2",
+        "x": 33295,
+        "y": 4717,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "You can very easily do a region boss here in multi player (you can use self hosted LAN server). By going in and out tenths of times, the ghosts outside of the cave will multiply. They will always have lvl1 so you can easily kill them (AoE damage helps a lot). It is also a good place to farm items for low level characters.",
+        "linkedMarkerId": "cave-dryad-2-inside"
+      },
+      {
+        "id": "cave-dryad-2-inside",
+        "x": 48399,
+        "y": 13293,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-2"
+      },
+      {
+        "id": "cave-dryad-3",
+        "x": 32272,
+        "y": 4766,
+        "z": 0,
+        "label": "Pong Cave Entrance",
+        "description": "The portal becomes active after completing the Underworld campaign.",
+        "linkedMarkerId": "cave-dryad-3-inside"
+      },
+      {
+        "id": "cave-dryad-3-inside",
+        "x": 26457,
+        "y": 21105,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-3"
+      },
+      {
+        "id": "cave-dryad-4",
+        "x": 32729,
+        "y": 6455,
+        "z": 0,
+        "label": "Babylon 5 Cave Entrance",
+        "description": "The hidden path to the platform leads through the trees, northwest from the entrance.",
+        "linkedMarkerId": "cave-dryad-4-inside"
+      },
+      {
+        "id": "cave-dryad-4-inside",
+        "x": 39950,
+        "y": 16345,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-4"
+      },
+      {
+        "id": "cave-dryad-5",
+        "x": 30518,
+        "y": 5583,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-5-inside"
+      },
+      {
+        "id": "cave-dryad-5-inside",
+        "x": 27190,
+        "y": 22351,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-5"
+      },
+      {
+        "id": "cave-dryad-5-inside-1",
+        "x": 26336,
+        "y": 22209,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-5-inside-2"
+      },
+      {
+        "id": "cave-dryad-5-inside-2",
+        "x": 28002,
+        "y": 21760,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-5-inside-1"
+      },
+      {
+        "id": "cave-dryad-6",
+        "x": 35429,
+        "y": 5836,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null
+      },
+      {
+        "id": "cave-dryad-7",
+        "x": 35288,
+        "y": 6378,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null
+      },
+      {
+        "id": "cave-dryad-8",
+        "x": 34825,
+        "y": 6676,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null
+      },
+      {
+        "id": "cave-dryad-9",
+        "x": 36231,
+        "y": 6494,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-9-inside"
+      },
+      {
+        "id": "cave-dryad-9-inside",
+        "x": 37168,
+        "y": 6157,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-9"
+      },
+      {
+        "id": "cave-dryad-9-inside-1",
+        "x": 37109,
+        "y": 6133,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-9-inside-2"
+      },
+      {
+        "id": "cave-dryad-9-inside-2",
+        "x": 38282,
+        "y": 6701,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dryad-9-inside-1"
+      },
+      {
+        "id": "cave-purgatori-1",
+        "x": 26789,
+        "y": 3970,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-1-inside"
+      },
+      {
+        "id": "cave-purgatori-1-inside",
+        "x": 12868,
+        "y": 14291,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-1"
+      },
+      {
+        "id": "cave-purgatori-2",
+        "x": 28132,
+        "y": 4922,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-2-inside"
+      },
+      {
+        "id": "cave-purgatori-2-inside",
+        "x": 30907,
+        "y": 21352,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-2"
+      },
+      {
+        "id": "cave-purgatori-3",
+        "x": 23245,
+        "y": 4236,
+        "z": 0,
+        "label": "Mines Main Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-3-inside"
+      },
+      {
+        "id": "cave-purgatori-3-inside",
+        "x": 13258,
+        "y": 9225,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-3"
+      },
+      {
+        "id": "cave-purgatori-4",
+        "x": 22825,
+        "y": 4504,
+        "z": 0,
+        "label": "Mines Secret Cave Entrance",
+        "description": "In the campaign, the door needs to be unlocked by Gargaduk.",
+        "linkedMarkerId": "cave-purgatori-4-inside"
+      },
+      {
+        "id": "cave-purgatori-4-inside",
+        "x": 12842,
+        "y": 9494,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-4"
+      },
+      {
+        "id": "cave-purgatori-4-inside-1",
+        "x": 12836,
+        "y": 9588,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-4-inside-2"
+      },
+      {
+        "id": "cave-purgatori-4-inside-2",
+        "x": 11984,
+        "y": 10385,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-4-inside-1"
+      },
+      {
+        "id": "cave-purgatori-4-inside-3",
+        "x": 10802,
+        "y": 10867,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-4-inside-4"
+      },
+      {
+        "id": "cave-purgatori-4-inside-4",
+        "x": 13002,
+        "y": 10681,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-purgatori-4-inside-3"
+      },
+      {
+        "id": "cave-embalmed-1",
+        "x": 21880,
+        "y": 3979,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-embalmed-1-inside"
+      },
+      {
+        "id": "cave-embalmed-1-inside",
+        "x": 45100,
+        "y": 14506,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-embalmed-1"
+      },
+      {
+        "id": "cave-dwarven-1",
+        "x": 28133,
+        "y": 6483,
+        "z": 0,
+        "label": "Dwarven Burial Chamber Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-1-inside"
+      },
+      {
+        "id": "cave-dwarven-1-inside",
+        "x": 30317,
+        "y": 22961,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-1"
+      },
+      {
+        "id": "cave-dwarven-2",
+        "x": 26217,
+        "y": 6409,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-2-inside"
+      },
+      {
+        "id": "cave-dwarven-2-inside",
+        "x": 22881,
+        "y": 21554,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-2"
+      },
+      {
+        "id": "cave-dwarven-3",
+        "x": 26085,
+        "y": 6789,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-3-inside"
+      },
+      {
+        "id": "cave-dwarven-3-inside",
+        "x": 19840,
+        "y": 22300,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-3"
+      },
+      {
+        "id": "cave-dwarven-4",
+        "x": 26420,
+        "y": 6893,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-4-inside"
+      },
+      {
+        "id": "cave-dwarven-4-inside",
+        "x": 13093,
+        "y": 15003,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-4"
+      },
+      {
+        "id": "cave-dwarven-5",
+        "x": 26776,
+        "y": 6644,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-5-inside"
+      },
+      {
+        "id": "cave-dwarven-5-inside",
+        "x": 29292,
+        "y": 23473,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-dwarven-5"
+      },
+      {
+        "id": "cave-shaddar-1",
+        "x": 34300,
+        "y": 14496,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-1-inside"
+      },
+      {
+        "id": "cave-shaddar-1-inside",
+        "x": 38400,
+        "y": 13341,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-1"
+      },
+      {
+        "id": "cave-shaddar-2",
+        "x": 33997,
+        "y": 14198,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-2-inside"
+      },
+      {
+        "id": "cave-shaddar-2-inside",
+        "x": 14661,
+        "y": 18937,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-2"
+      },
+      {
+        "id": "cave-shaddar-3",
+        "x": 32538,
+        "y": 14963,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-3-inside"
+      },
+      {
+        "id": "cave-shaddar-3-inside",
+        "x": 34335,
+        "y": 18662,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-3"
+      },
+      {
+        "id": "cave-shaddar-4",
+        "x": 31610,
+        "y": 14905,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-4-inside"
+      },
+      {
+        "id": "cave-shaddar-4-inside",
+        "x": 33696,
+        "y": 18621,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-4"
+      },
+      {
+        "id": "cave-shaddar-5",
+        "x": 31616,
+        "y": 14482,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-5-inside"
+      },
+      {
+        "id": "cave-shaddar-5-inside",
+        "x": 19638,
+        "y": 18758,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-5"
+      },
+      {
+        "id": "cave-shaddar-6",
+        "x": 31134,
+        "y": 14303,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-6-inside"
+      },
+      {
+        "id": "cave-shaddar-6-inside",
+        "x": 11731,
+        "y": 8473,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-6"
+      },
+      {
+        "id": "cave-shaddar-6-inside-1",
+        "x": 11344,
+        "y": 8443,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-6-inside-2"
+      },
+      {
+        "id": "cave-shaddar-6-inside-2",
+        "x": 12869,
+        "y": 8282,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-shaddar-6-inside-1"
+      },
+      {
+        "id": "cave-swamp-1",
+        "x": 33260,
+        "y": 13449,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-1-inside"
+      },
+      {
+        "id": "cave-swamp-1-inside",
+        "x": 12613,
+        "y": 8095,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-1"
+      },
+      {
+        "id": "cave-swamp-2",
+        "x": 31559,
+        "y": 11217,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-2-inside"
+      },
+      {
+        "id": "cave-swamp-2-inside",
+        "x": 31926,
+        "y": 18797,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-2"
+      },
+      {
+        "id": "cave-swamp-3",
+        "x": 30869,
+        "y": 12809,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-3-inside"
+      },
+      {
+        "id": "cave-swamp-3-inside",
+        "x": 48476,
+        "y": 11757,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-3"
+      },
+      {
+        "id": "cave-swamp-4",
+        "x": 30997,
+        "y": 12457,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-4-inside"
+      },
+      {
+        "id": "cave-swamp-4-inside",
+        "x": 24990,
+        "y": 17919,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-4"
+      },
+      {
+        "id": "cave-swamp-5",
+        "x": 32916,
+        "y": 12693,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-5-inside"
+      },
+      {
+        "id": "cave-swamp-5-inside",
+        "x": 47409,
+        "y": 11261,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-5"
+      },
+      {
+        "id": "cave-swamp-6",
+        "x": 33294,
+        "y": 12664,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-6-inside"
+      },
+      {
+        "id": "cave-swamp-6-inside",
+        "x": 25856,
+        "y": 18337,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-6"
+      },
+      {
+        "id": "cave-swamp-7",
+        "x": 34088,
+        "y": 12978,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-7-inside"
+      },
+      {
+        "id": "cave-swamp-7-inside",
+        "x": 35769,
+        "y": 19022,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-7"
+      },
+      {
+        "id": "cave-swamp-8",
+        "x": 35435,
+        "y": 12670,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-8-inside"
+      },
+      {
+        "id": "cave-swamp-8-inside",
+        "x": 41818,
+        "y": 13803,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-8"
+      },
+      {
+        "id": "cave-swamp-9",
+        "x": 35867,
+        "y": 12348,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-9-inside"
+      },
+      {
+        "id": "cave-swamp-9-inside",
+        "x": 42636,
+        "y": 16386,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-9"
+      },
+      {
+        "id": "cave-swamp-10",
+        "x": 35559,
+        "y": 12067,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-10-inside"
+      },
+      {
+        "id": "cave-swamp-10-inside",
+        "x": 28030,
+        "y": 19445,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-10"
+      },
+      {
+        "id": "cave-swamp-11",
+        "x": 34599,
+        "y": 12225,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-11-inside"
+      },
+      {
+        "id": "cave-swamp-11-inside",
+        "x": 26772,
+        "y": 18992,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-11"
+      },
+      {
+        "id": "cave-swamp-12",
+        "x": 32209,
+        "y": 10893,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-12-inside"
+      },
+      {
+        "id": "cave-swamp-12-inside",
+        "x": 32001,
+        "y": 20381,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-12"
+      },
+      {
+        "id": "cave-swamp-13",
+        "x": 33505,
+        "y": 10970,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-13-inside"
+      },
+      {
+        "id": "cave-swamp-13-inside",
+        "x": 39415,
+        "y": 12766,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-13"
+      },
+      {
+        "id": "cave-swamp-14",
+        "x": 32681,
+        "y": 10545,
+        "z": 0,
+        "label": "Ghost Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-14-inside-1"
+      },
+      {
+        "id": "cave-swamp-14-inside-1",
+        "x": 3879,
+        "y": 13581,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-14"
+      },
+      {
+        "id": "cave-swamp-14-inside-2",
+        "x": 3075,
+        "y": 13711,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-14"
+      },
+      {
+        "id": "cave-swamp-15",
+        "x": 33491,
+        "y": 11993,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-15-inside"
+      },
+      {
+        "id": "cave-swamp-15-inside",
+        "x": 40713,
+        "y": 13213,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-15"
+      },
+      {
+        "id": "cave-swamp-16",
+        "x": 33601,
+        "y": 11747,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-16-inside"
+      },
+      {
+        "id": "cave-swamp-16-inside",
+        "x": 32874,
+        "y": 21048,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-16"
+      },
+      {
+        "id": "cave-swamp-17",
+        "x": 36109,
+        "y": 10407,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-17-inside"
+      },
+      {
+        "id": "cave-swamp-17-inside",
+        "x": 30840,
+        "y": 20032,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-17"
+      },
+      {
+        "id": "cave-swamp-18",
+        "x": 34532,
+        "y": 11196,
+        "z": 0,
+        "label": "Gloomoor Arena Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-18-inside"
+      },
+      {
+        "id": "cave-swamp-18-inside",
+        "x": 43747,
+        "y": 14750,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-18"
+      },
+      {
+        "id": "cave-swamp-19",
+        "x": 34586,
+        "y": 11196,
+        "z": 0,
+        "label": "Gloomoor Arena Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-19-inside"
+      },
+      {
+        "id": "cave-swamp-19-inside",
+        "x": 43803,
+        "y": 14750,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-19"
+      },
+      {
+        "id": "cave-swamp-20",
+        "x": 34560,
+        "y": 11255,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-20-inside"
+      },
+      {
+        "id": "cave-swamp-20-inside",
+        "x": 43774,
+        "y": 14773,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-swamp-20"
+      },
+      {
+        "id": "cave-swamp-21",
+        "x": 34292,
+        "y": 11585,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "To be able to go through the portal, you need to start the quest by talking to the NPC next to the portal.",
+        "linkedMarkerId": "cave-swamp-21-inside-1"
+      },
+      {
+        "id": "cave-swamp-21-inside-1",
+        "x": 17512,
+        "y": 17772,
+        "z": 0,
+        "label": "Dropoff Point",
+        "description": "The teleport will drop you here."
+      },
+      {
+        "id": "cave-swamp-21-inside-2",
+        "x": 16973,
+        "y": 17607,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "After teleporting to Ancaria, the quest will complete and you won't be able to go back to this cave anymore.",
+        "linkedMarkerId": "cave-swamp-21"
+      },
+      {
+        "id": "cave-tyr-fasul-1",
+        "x": 16258,
+        "y": 9341,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-1-inside"
+      },
+      {
+        "id": "cave-tyr-fasul-1-inside",
+        "x": 24981,
+        "y": 19986,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-1"
+      },
+      {
+        "id": "cave-tyr-fasul-2",
+        "x": 16708,
+        "y": 10243,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-2-inside"
+      },
+      {
+        "id": "cave-tyr-fasul-2-inside",
+        "x": 25700,
+        "y": 20614,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-2"
+      },
+      {
+        "id": "cave-tyr-fasul-3",
+        "x": 17789,
+        "y": 8571,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-3-inside"
+      },
+      {
+        "id": "cave-tyr-fasul-3-inside",
+        "x": 23848,
+        "y": 19556,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-tyr-fasul-3"
+      },
+      {
+        "id": "cave-desert-1",
+        "x": 17284,
+        "y": 12909,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-1-inside"
+      },
+      {
+        "id": "cave-desert-1-inside",
+        "x": 16740,
+        "y": 18477,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-1"
+      },
+      {
+        "id": "cave-desert-2",
+        "x": 18204,
+        "y": 12660,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-2-inside"
+      },
+      {
+        "id": "cave-desert-2-inside",
+        "x": 14789,
+        "y": 17401,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-2"
+      },
+      {
+        "id": "cave-desert-3",
+        "x": 20513,
+        "y": 12744,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-3-inside"
+      },
+      {
+        "id": "cave-desert-3-inside",
+        "x": 15579,
+        "y": 18003,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-3"
+      },
+      {
+        "id": "cave-desert-4",
+        "x": 20563,
+        "y": 13093,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-4-inside"
+      },
+      {
+        "id": "cave-desert-4-inside",
+        "x": 17470,
+        "y": 18941,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-4"
+      },
+      {
+        "id": "cave-desert-5",
+        "x": 20587,
+        "y": 14085,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-5-inside"
+      },
+      {
+        "id": "cave-desert-5-inside",
+        "x": 18877,
+        "y": 19658,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-5"
+      },
+      {
+        "id": "cave-desert-6",
+        "x": 20895,
+        "y": 13229,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-6-inside"
+      },
+      {
+        "id": "cave-desert-6-inside",
+        "x": 5854,
+        "y": 11683,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-6"
+      },
+      {
+        "id": "cave-desert-7",
+        "x": 22205,
+        "y": 13321,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-7-inside"
+      },
+      {
+        "id": "cave-desert-7-inside",
+        "x": 7061,
+        "y": 11980,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-7"
+      },
+      {
+        "id": "cave-desert-8",
+        "x": 22359,
+        "y": 13569,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-8-inside"
+      },
+      {
+        "id": "cave-desert-8-inside",
+        "x": 18852,
+        "y": 18189,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-8"
+      },
+      {
+        "id": "cave-desert-9",
+        "x": 22319,
+        "y": 14278,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-9-inside"
+      },
+      {
+        "id": "cave-desert-9-inside",
+        "x": 21964,
+        "y": 19707,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-9"
+      },
+      {
+        "id": "cave-desert-10",
+        "x": 23493,
+        "y": 13936,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-10-inside"
+      },
+      {
+        "id": "cave-desert-10-inside",
+        "x": 11124,
+        "y": 17047,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-10"
+      },
+      {
+        "id": "cave-desert-11",
+        "x": 24433,
+        "y": 14850,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-11-inside"
+      },
+      {
+        "id": "cave-desert-11-inside",
+        "x": 12469,
+        "y": 16432,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-11"
+      },
+      {
+        "id": "cave-desert-12",
+        "x": 25050,
+        "y": 13164,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-12-inside"
+      },
+      {
+        "id": "cave-desert-12-inside",
+        "x": 22889,
+        "y": 20266,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-12"
+      },
+      {
+        "id": "cave-desert-13",
+        "x": 25716,
+        "y": 14605,
+        "z": 0,
+        "label": "Orc Cave West Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-13-inside"
+      },
+      {
+        "id": "cave-desert-13-inside",
+        "x": 8805,
+        "y": 14102,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-13"
+      },
+      {
+        "id": "cave-desert-14",
+        "x": 26897,
+        "y": 14785,
+        "z": 0,
+        "label": "Orc Cave East Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-14-inside"
+      },
+      {
+        "id": "cave-desert-14-inside",
+        "x": 10095,
+        "y": 14295,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-14"
+      },
+      {
+        "id": "cave-desert-15",
+        "x": 27364,
+        "y": 13297,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-15-inside"
+      },
+      {
+        "id": "cave-desert-15-inside",
+        "x": 20702,
+        "y": 19279,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-15"
+      },
+      {
+        "id": "cave-desert-16",
+        "x": 28599,
+        "y": 13464,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-16-inside"
+      },
+      {
+        "id": "cave-desert-16-inside",
+        "x": 38508,
+        "y": 16580,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-16"
+      },
+      {
+        "id": "cave-desert-17",
+        "x": 29168,
+        "y": 14152,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-17-inside"
+      },
+      {
+        "id": "cave-desert-17-inside",
+        "x": 23609,
+        "y": 20732,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-17"
+      },
+      {
+        "id": "cave-desert-18",
+        "x": 29896,
+        "y": 14369,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-18-inside"
+      },
+      {
+        "id": "cave-desert-18-inside",
+        "x": 35435,
+        "y": 17436,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-desert-18"
+      },
+      {
+        "id": "cave-lava-1",
+        "x": 17551,
+        "y": 12284,
+        "z": 0,
+        "label": "Alkazaba Noc Draco Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-1-inside"
+      },
+      {
+        "id": "cave-lava-1-inside",
+        "x": 11506,
+        "y": 12855,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-1"
+      },
+      {
+        "id": "cave-lava-2",
+        "x": 16585,
+        "y": 12514,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-2-inside"
+      },
+      {
+        "id": "cave-lava-2-inside",
+        "x": 10494,
+        "y": 12954,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-2"
+      },
+      {
+        "id": "cave-lava-3",
+        "x": 16376,
+        "y": 12123,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-3-inside"
+      },
+      {
+        "id": "cave-lava-3-inside",
+        "x": 10146,
+        "y": 11688,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-3"
+      },
+      {
+        "id": "cave-lava-4",
+        "x": 15969,
+        "y": 11642,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-lava-4-inside"
+      },
+      {
+        "id": "cave-lava-4-inside",
+        "x": 9541,
+        "y": 11167,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "The gate will be locked until you defeat nearby dragon, Sirithcam.",
+        "linkedMarkerId": "cave-lava-4"
+      },
+      {
+        "id": "cave-naguali-1",
+        "x": 21590,
+        "y": 12456,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-1-inside"
+      },
+      {
+        "id": "cave-naguali-1-inside",
+        "x": 8829,
+        "y": 16932,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-1"
+      },
+      {
+        "id": "cave-naguali-2",
+        "x": 21339,
+        "y": 13057,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-2-inside"
+      },
+      {
+        "id": "cave-naguali-2-inside",
+        "x": 13620,
+        "y": 12610,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-2"
+      },
+      {
+        "id": "cave-naguali-3",
+        "x": 21102,
+        "y": 14285,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-3-inside"
+      },
+      {
+        "id": "cave-naguali-3-inside",
+        "x": 36467,
+        "y": 8126,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-naguali-3"
+      },
+      {
+        "id": "cave-pirate-1",
+        "x": 15465,
+        "y": 15784,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-1-inside"
+      },
+      {
+        "id": "cave-pirate-1-inside",
+        "x": 22493,
+        "y": 23767,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-1"
+      },
+      {
+        "id": "cave-pirate-2",
+        "x": 16533,
+        "y": 14684,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-2-inside"
+      },
+      {
+        "id": "cave-pirate-2-inside",
+        "x": 25690,
+        "y": 24134,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-2"
+      },
+      {
+        "id": "cave-pirate-3",
+        "x": 16722,
+        "y": 14730,
+        "z": 1,
+        "label": "Hero Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-3-inside"
+      },
+      {
+        "id": "cave-pirate-3-inside",
+        "x": 26527,
+        "y": 24763,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-3"
+      },
+      {
+        "id": "cave-pirate-4",
+        "x": 19955,
+        "y": 15855,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-4-inside"
+      },
+      {
+        "id": "cave-pirate-4-inside",
+        "x": 24395,
+        "y": 23361,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-4"
+      },
+      {
+        "id": "cave-pirate-5",
+        "x": 19979,
+        "y": 15417,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-5-inside"
+      },
+      {
+        "id": "cave-pirate-5-inside",
+        "x": 37374,
+        "y": 7353,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-5"
+      },
+      {
+        "id": "cave-pirate-6",
+        "x": 16419,
+        "y": 14938,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-6-inside"
+      },
+      {
+        "id": "cave-pirate-6-inside",
+        "x": 15452,
+        "y": 20162,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-6"
+      },
+      {
+        "id": "cave-pirate-6-inside-1",
+        "x": 14998,
+        "y": 19909,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-6-inside-2"
+      },
+      {
+        "id": "cave-pirate-6-inside-2",
+        "x": 21151,
+        "y": 21667,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-6-inside-1"
+      },
+      {
+        "id": "cave-pirate-7",
+        "x": 18284,
+        "y": 15339,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-7-inside"
+      },
+      {
+        "id": "cave-pirate-7-inside",
+        "x": 21376,
+        "y": 23067,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-7"
+      },
+      {
+        "id": "cave-pirate-7-inside-1",
+        "x": 20572,
+        "y": 22755,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-7-inside-2"
+      },
+      {
+        "id": "cave-pirate-7-inside-2",
+        "x": 22602,
+        "y": 22716,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-pirate-7-inside-1"
+      },
+      {
+        "id": "cave-seraphim-1",
+        "x": 21331,
+        "y": 6660,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-1-inside"
+      },
+      {
+        "id": "cave-seraphim-1-inside",
+        "x": 20665,
+        "y": 20094,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-1"
+      },
+      {
+        "id": "cave-seraphim-2",
+        "x": 22525,
+        "y": 6519,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-2-inside"
+      },
+      {
+        "id": "cave-seraphim-2-inside",
+        "x": 13251,
+        "y": 18295,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-2"
+      },
+      {
+        "id": "cave-seraphim-3",
+        "x": 23524,
+        "y": 6431,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-3-inside"
+      },
+      {
+        "id": "cave-seraphim-3-inside",
+        "x": 21573,
+        "y": 20859,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-3"
+      },
+      {
+        "id": "cave-seraphim-4",
+        "x": 24393,
+        "y": 5931,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-4-inside"
+      },
+      {
+        "id": "cave-seraphim-4-inside",
+        "x": 38638,
+        "y": 15636,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-4"
+      },
+      {
+        "id": "cave-seraphim-5",
+        "x": 24628,
+        "y": 5921,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-5-inside"
+      },
+      {
+        "id": "cave-seraphim-5-inside",
+        "x": 39055,
+        "y": 15749,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-5"
+      },
+      {
+        "id": "cave-seraphim-6",
+        "x": 22962,
+        "y": 5684,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-6-inside"
+      },
+      {
+        "id": "cave-seraphim-6-inside",
+        "x": 38857,
+        "y": 15196,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-6"
+      },
+      {
+        "id": "cave-seraphim-7",
+        "x": 24793,
+        "y": 5665,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-7-inside"
+      },
+      {
+        "id": "cave-seraphim-7-inside",
+        "x": 16732,
+        "y": 20789,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-seraphim-7"
+      },
+      {
+        "id": "cave-main-sw-1",
+        "x": 19107,
+        "y": 11251,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-1-inside"
+      },
+      {
+        "id": "cave-main-sw-1-inside",
+        "x": 45737,
+        "y": 11414,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-1"
+      },
+      {
+        "id": "cave-main-sw-2",
+        "x": 19996,
+        "y": 10800,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-2-inside"
+      },
+      {
+        "id": "cave-main-sw-2-inside",
+        "x": 3829,
+        "y": 12214,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-2"
+      },
+      {
+        "id": "cave-main-sw-3",
+        "x": 19857,
+        "y": 10870,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-3-inside"
+      },
+      {
+        "id": "cave-main-sw-3-inside",
+        "x": 44396,
+        "y": 10857,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-3"
+      },
+      {
+        "id": "cave-main-sw-4",
+        "x": 18401,
+        "y": 10635,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-4-inside"
+      },
+      {
+        "id": "cave-main-sw-4-inside",
+        "x": 4853,
+        "y": 12723,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-4"
+      },
+      {
+        "id": "cave-main-sw-5",
+        "x": 20101,
+        "y": 9882,
+        "z": 0,
+        "label": "Pacman Cave Entrance",
+        "description": "The hidden path to this cave leads through the woods, northeast from the entrance.",
+        "linkedMarkerId": "cave-main-sw-5-inside"
+      },
+      {
+        "id": "cave-main-sw-5-inside",
+        "x": 10101,
+        "y": 17561,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-5"
+      },
+      {
+        "id": "cave-main-sw-6",
+        "x": 20837,
+        "y": 9581,
+        "z": 0,
+        "label": "Undead Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-6-inside"
+      },
+      {
+        "id": "cave-main-sw-6-inside",
+        "x": 18267,
+        "y": 20226,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-6"
+      },
+      {
+        "id": "cave-main-sw-7",
+        "x": 20079,
+        "y": 9600,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-7-inside"
+      },
+      {
+        "id": "cave-main-sw-7-inside",
+        "x": 46941,
+        "y": 12029,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-7"
+      },
+      {
+        "id": "cave-main-sw-8",
+        "x": 19228,
+        "y": 9560,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-8-inside"
+      },
+      {
+        "id": "cave-main-sw-8-inside",
+        "x": 22702,
+        "y": 18989,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-8"
+      },
+      {
+        "id": "cave-main-sw-9",
+        "x": 24315,
+        "y": 11764,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-9-inside"
+      },
+      {
+        "id": "cave-main-sw-9-inside",
+        "x": 21763,
+        "y": 17446,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-sw-9"
+      },
+      {
+        "id": "cave-main-nw-1",
+        "x": 19714,
+        "y": 8954,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-1-inside"
+      },
+      {
+        "id": "cave-main-nw-1-inside",
+        "x": 22770,
+        "y": 17981,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-1"
+      },
+      {
+        "id": "cave-main-nw-2",
+        "x": 22791,
+        "y": 8914,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-2-inside"
+      },
+      {
+        "id": "cave-main-nw-2-inside",
+        "x": 27901,
+        "y": 18400,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-2"
+      },
+      {
+        "id": "cave-main-nw-3",
+        "x": 21384,
+        "y": 8327,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-3-inside"
+      },
+      {
+        "id": "cave-main-nw-3-inside",
+        "x": 7570,
+        "y": 11159,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-3"
+      },
+      {
+        "id": "cave-main-nw-4",
+        "x": 22185,
+        "y": 7896,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-4-inside"
+      },
+      {
+        "id": "cave-main-nw-4-inside",
+        "x": 45662,
+        "y": 10465,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-4"
+      },
+      {
+        "id": "cave-main-nw-5",
+        "x": 21059,
+        "y": 7776,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-5-inside"
+      },
+      {
+        "id": "cave-main-nw-5-inside",
+        "x": 28027,
+        "y": 17374,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-5"
+      },
+      {
+        "id": "cave-main-nw-6",
+        "x": 20937,
+        "y": 7481,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-6-inside"
+      },
+      {
+        "id": "cave-main-nw-6-inside",
+        "x": 43675,
+        "y": 9363,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-6"
+      },
+      {
+        "id": "cave-main-nw-7",
+        "x": 21488,
+        "y": 7246,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-7-inside"
+      },
+      {
+        "id": "cave-main-nw-7-inside",
+        "x": 29953,
+        "y": 17301,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-7"
+      },
+      {
+        "id": "cave-main-nw-8",
+        "x": 22572,
+        "y": 7029,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-8-inside"
+      },
+      {
+        "id": "cave-main-nw-8-inside",
+        "x": 47614,
+        "y": 12553,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-8"
+      },
+      {
+        "id": "cave-main-nw-9",
+        "x": 23220,
+        "y": 7444,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-9-inside"
+      },
+      {
+        "id": "cave-main-nw-9-inside",
+        "x": 7743,
+        "y": 16386,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-9"
+      },
+      {
+        "id": "cave-main-nw-10",
+        "x": 23858,
+        "y": 7443,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-10-inside"
+      },
+      {
+        "id": "cave-main-nw-10-inside",
+        "x": 8135,
+        "y": 16389,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-10"
+      },
+      {
+        "id": "cave-main-nw-11",
+        "x": 23709,
+        "y": 7948,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-11-inside"
+      },
+      {
+        "id": "cave-main-nw-11-inside",
+        "x": 44543,
+        "y": 9818,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-11"
+      },
+      {
+        "id": "cave-main-nw-12",
+        "x": 22819,
+        "y": 7783,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-12-inside"
+      },
+      {
+        "id": "cave-main-nw-12-inside",
+        "x": 4235,
+        "y": 14637,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-12"
+      },
+      {
+        "id": "cave-main-nw-13",
+        "x": 23143,
+        "y": 10029,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-13-inside"
+      },
+      {
+        "id": "cave-main-nw-13-inside",
+        "x": 4694,
+        "y": 14400,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "To open the portal you need to kill the magician guarding it first.",
+        "linkedMarkerId": "cave-main-nw-13"
+      },
+      {
+        "id": "cave-main-nw-14",
+        "x": 24870,
+        "y": 7388,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-14-inside"
+      },
+      {
+        "id": "cave-main-nw-14-inside",
+        "x": 41469,
+        "y": 9218,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-14"
+      },
+      {
+        "id": "cave-main-nw-15",
+        "x": 25190,
+        "y": 7316,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-15-inside"
+      },
+      {
+        "id": "cave-main-nw-15-inside",
+        "x": 42651,
+        "y": 8854,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-15"
+      },
+      {
+        "id": "cave-main-nw-16",
+        "x": 25345,
+        "y": 7578,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-16-inside"
+      },
+      {
+        "id": "cave-main-nw-16-inside",
+        "x": 23930,
+        "y": 17388,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-16"
+      },
+      {
+        "id": "cave-main-nw-17",
+        "x": 26173,
+        "y": 8107,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-17-inside"
+      },
+      {
+        "id": "cave-main-nw-17-inside",
+        "x": 3949,
+        "y": 11195,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-17"
+      },
+      {
+        "id": "cave-main-nw-18",
+        "x": 25711,
+        "y": 7899,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-18-inside"
+      },
+      {
+        "id": "cave-main-nw-18-inside",
+        "x": 25853,
+        "y": 17290,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-nw-18"
+      },
+      {
+        "id": "cave-main-se-1",
+        "x": 24024,
+        "y": 10371,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-1-inside"
+      },
+      {
+        "id": "cave-main-se-1-inside",
+        "x": 26275,
+        "y": 19614,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-1"
+      },
+      {
+        "id": "cave-main-se-2",
+        "x": 25339,
+        "y": 11067,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-2-inside"
+      },
+      {
+        "id": "cave-main-se-2-inside",
+        "x": 17313,
+        "y": 19743,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-2"
+      },
+      {
+        "id": "cave-main-se-3",
+        "x": 27162,
+        "y": 10549,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-3-inside"
+      },
+      {
+        "id": "cave-main-se-3-inside",
+        "x": 27187,
+        "y": 20031,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-3"
+      },
+      {
+        "id": "cave-main-se-4",
+        "x": 25040,
+        "y": 11669,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-4-inside"
+      },
+      {
+        "id": "cave-main-se-4-inside",
+        "x": 29554,
+        "y": 20646,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-4"
+      },
+      {
+        "id": "cave-main-se-5",
+        "x": 26214,
+        "y": 11884,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-5-inside"
+      },
+      {
+        "id": "cave-main-se-5-inside",
+        "x": 41599,
+        "y": 8322,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-5"
+      },
+      {
+        "id": "cave-main-se-6",
+        "x": 27488,
+        "y": 11744,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-6-inside"
+      },
+      {
+        "id": "cave-main-se-6-inside",
+        "x": 2806,
+        "y": 11701,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-6"
+      },
+      {
+        "id": "cave-main-se-7",
+        "x": 27635,
+        "y": 11694,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-7-inside"
+      },
+      {
+        "id": "cave-main-se-7-inside",
+        "x": 43346,
+        "y": 10413,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-7"
+      },
+      {
+        "id": "cave-main-se-8",
+        "x": 28096,
+        "y": 12413,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-8-inside"
+      },
+      {
+        "id": "cave-main-se-8-inside",
+        "x": 29037,
+        "y": 19998,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-8"
+      },
+      {
+        "id": "cave-main-se-9",
+        "x": 28412,
+        "y": 12330,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-9-inside"
+      },
+      {
+        "id": "cave-main-se-9-inside",
+        "x": 33492,
+        "y": 19496,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-9"
+      },
+      {
+        "id": "cave-main-se-10",
+        "x": 28537,
+        "y": 12246,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-10-inside"
+      },
+      {
+        "id": "cave-main-se-10-inside",
+        "x": 33649,
+        "y": 19417,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-10"
+      },
+      {
+        "id": "cave-main-se-11",
+        "x": 30389,
+        "y": 11810,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-11-inside"
+      },
+      {
+        "id": "cave-main-se-11-inside",
+        "x": 40045,
+        "y": 7659,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-11"
+      },
+      {
+        "id": "cave-main-se-12",
+        "x": 27044,
+        "y": 11176,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-12-inside"
+      },
+      {
+        "id": "cave-main-se-12-inside",
+        "x": 42874,
+        "y": 14325,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-12"
+      },
+      {
+        "id": "cave-main-se-13",
+        "x": 27747,
+        "y": 11261,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-13-inside"
+      },
+      {
+        "id": "cave-main-se-13-inside",
+        "x": 19790,
+        "y": 17390,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-13"
+      },
+      {
+        "id": "cave-main-se-14",
+        "x": 29351,
+        "y": 10865,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-14-inside"
+      },
+      {
+        "id": "cave-main-se-14-inside",
+        "x": 6903,
+        "y": 13750,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-14"
+      },
+      {
+        "id": "cave-main-se-15",
+        "x": 29504,
+        "y": 10922,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-15-inside"
+      },
+      {
+        "id": "cave-main-se-15-inside",
+        "x": 38399,
+        "y": 8752,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-15"
+      },
+      {
+        "id": "cave-main-se-16",
+        "x": 30352,
+        "y": 10756,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-16-inside"
+      },
+      {
+        "id": "cave-main-se-16-inside",
+        "x": 21548,
+        "y": 18447,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-16"
+      },
+      {
+        "id": "cave-main-se-17",
+        "x": 30276,
+        "y": 11445,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-17-inside"
+      },
+      {
+        "id": "cave-main-se-17-inside",
+        "x": 20559,
+        "y": 17941,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-17"
+      },
+      {
+        "id": "cave-main-se-18",
+        "x": 30509,
+        "y": 11207,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-18-inside"
+      },
+      {
+        "id": "cave-main-se-18-inside",
+        "x": 30114,
+        "y": 18328,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-18"
+      },
+      {
+        "id": "cave-main-se-19",
+        "x": 31151,
+        "y": 11328,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-19-inside"
+      },
+      {
+        "id": "cave-main-se-19-inside",
+        "x": 30698,
+        "y": 18213,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-19"
+      },
+      {
+        "id": "cave-main-se-20",
+        "x": 31319,
+        "y": 11306,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-20-inside"
+      },
+      {
+        "id": "cave-main-se-20-inside",
+        "x": 31576,
+        "y": 18808,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-20"
+      },
+      {
+        "id": "cave-main-se-21",
+        "x": 27877,
+        "y": 11955,
+        "z": 0,
+        "label": "Bellevue Arena Entrance",
+        "description": "It is only accessible for Gladiator at the start of the campaign.",
+        "linkedMarkerId": "cave-main-se-21-inside"
+      },
+      {
+        "id": "cave-main-se-21-inside",
+        "x": 39393,
+        "y": 8219,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-21"
+      },
+      {
+        "id": "cave-main-se-22",
+        "x": 27927,
+        "y": 11955,
+        "z": 0,
+        "label": "Bellevue Arena Entrance",
+        "description": "It is only accessible for Gladiator at the start of the campaign.",
+        "linkedMarkerId": "cave-main-se-22-inside"
+      },
+      {
+        "id": "cave-main-se-22-inside",
+        "x": 39452,
+        "y": 8219,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-22"
+      },
+      {
+        "id": "cave-main-se-23",
+        "x": 27904,
+        "y": 12014,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-23-inside"
+      },
+      {
+        "id": "cave-main-se-23-inside",
+        "x": 39422,
+        "y": 8246,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-se-23"
+      },
+      {
+        "id": "cave-main-ne-1",
+        "x": 28664,
+        "y": 10522,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-1-inside"
+      },
+      {
+        "id": "cave-main-ne-1-inside",
+        "x": 2804,
+        "y": 12723,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-1"
+      },
+      {
+        "id": "cave-main-ne-2",
+        "x": 29393,
+        "y": 10239,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-2-inside"
+      },
+      {
+        "id": "cave-main-ne-2-inside",
+        "x": 39167,
+        "y": 7054,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-2"
+      },
+      {
+        "id": "cave-main-ne-3",
+        "x": 29844,
+        "y": 10128,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-3-inside"
+      },
+      {
+        "id": "cave-main-ne-3-inside",
+        "x": 16257,
+        "y": 19163,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-3"
+      },
+      {
+        "id": "cave-main-ne-4",
+        "x": 30591,
+        "y": 10212,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-4-inside"
+      },
+      {
+        "id": "cave-main-ne-4-inside",
+        "x": 39108,
+        "y": 9383,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-4"
+      },
+      {
+        "id": "cave-main-ne-5",
+        "x": 26352,
+        "y": 9934,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-5-inside"
+      },
+      {
+        "id": "cave-main-ne-5-inside",
+        "x": 39168,
+        "y": 13959,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-5"
+      },
+      {
+        "id": "cave-main-ne-6",
+        "x": 24150,
+        "y": 9796,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-6-inside"
+      },
+      {
+        "id": "cave-main-ne-6-inside",
+        "x": 19218,
+        "y": 20795,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-6"
+      },
+      {
+        "id": "cave-main-ne-7",
+        "x": 29455,
+        "y": 8616,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-7-inside"
+      },
+      {
+        "id": "cave-main-ne-7-inside",
+        "x": 26970,
+        "y": 17900,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-7"
+      },
+      {
+        "id": "cave-main-ne-8",
+        "x": 29207,
+        "y": 8545,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-8-inside"
+      },
+      {
+        "id": "cave-main-ne-8-inside",
+        "x": 11590,
+        "y": 7512,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-8"
+      },
+      {
+        "id": "cave-main-ne-9",
+        "x": 29101,
+        "y": 8439,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-9-inside"
+      },
+      {
+        "id": "cave-main-ne-9-inside",
+        "x": 11424,
+        "y": 7351,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-9"
+      },
+      {
+        "id": "cave-main-ne-10",
+        "x": 27527,
+        "y": 8797,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-10-inside"
+      },
+      {
+        "id": "cave-main-ne-10-inside",
+        "x": 5872,
+        "y": 13236,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-10"
+      },
+      {
+        "id": "cave-main-ne-11",
+        "x": 28133,
+        "y": 9236,
+        "z": 0,
+        "label": "Braverock Arena Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-11-inside"
+      },
+      {
+        "id": "cave-main-ne-11-inside",
+        "x": 40416,
+        "y": 14365,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-11"
+      },
+      {
+        "id": "cave-main-ne-12",
+        "x": 28181,
+        "y": 9237,
+        "z": 0,
+        "label": "Braverock Arena Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-12-inside"
+      },
+      {
+        "id": "cave-main-ne-12-inside",
+        "x": 40475,
+        "y": 14365,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-12"
+      },
+      {
+        "id": "cave-main-ne-13",
+        "x": 28160,
+        "y": 9293,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-13-inside"
+      },
+      {
+        "id": "cave-main-ne-13-inside",
+        "x": 40448,
+        "y": 14384,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-13"
+      },
+      {
+        "id": "cave-main-ne-14",
+        "x": 26203,
+        "y": 8997,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-14-inside"
+      },
+      {
+        "id": "cave-main-ne-14-inside",
+        "x": 24935,
+        "y": 19033,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-14"
+      },
+      {
+        "id": "cave-main-ne-15",
+        "x": 25839,
+        "y": 9181,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-15-inside"
+      },
+      {
+        "id": "cave-main-ne-15-inside",
+        "x": 41595,
+        "y": 14939,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-15"
+      },
+      {
+        "id": "cave-main-ne-16",
+        "x": 25967,
+        "y": 8691,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-16-inside"
+      },
+      {
+        "id": "cave-main-ne-16-inside",
+        "x": 23729,
+        "y": 18494,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-16"
+      },
+      {
+        "id": "cave-main-ne-17",
+        "x": 25215,
+        "y": 8781,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-17-inside"
+      },
+      {
+        "id": "cave-main-ne-17-inside",
+        "x": 40613,
+        "y": 8839,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-17"
+      },
+      {
+        "id": "cave-main-ne-18",
+        "x": 27737,
+        "y": 8981,
+        "z": 1,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-18-inside"
+      },
+      {
+        "id": "cave-main-ne-18-inside",
+        "x": 36254,
+        "y": 18068,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-18"
+      },
+      {
+        "id": "cave-main-ne-18-inside-1",
+        "x": 36551,
+        "y": 17930,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-18-inside-2"
+      },
+      {
+        "id": "cave-main-ne-18-inside-2",
+        "x": 37710,
+        "y": 18346,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-18-inside-1"
+      },
+      {
+        "id": "cave-main-ne-19",
+        "x": 27001,
+        "y": 8429,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19-inside"
+      },
+      {
+        "id": "cave-main-ne-19-inside",
+        "x": 39534,
+        "y": 17616,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19"
+      },
+      {
+        "id": "cave-main-ne-19-inside-1",
+        "x": 39680,
+        "y": 17037,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19-inside-2"
+      },
+      {
+        "id": "cave-main-ne-19-inside-2",
+        "x": 41326,
+        "y": 17242,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19-inside-1"
+      },
+      {
+        "id": "cave-main-ne-19-inside-3",
+        "x": 41775,
+        "y": 17059,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19-inside-4"
+      },
+      {
+        "id": "cave-main-ne-19-inside-4",
+        "x": 34967,
+        "y": 20212,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-19-inside-3"
+      },
+      {
+        "id": "cave-main-ne-20",
+        "x": 26839,
+        "y": 9395,
+        "z": 0,
+        "label": "Ascaron Tavern Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-inside"
+      },
+      {
+        "id": "cave-main-ne-20-inside",
+        "x": 43417,
+        "y": 11416,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-1",
+        "x": 43503,
+        "y": 11276,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-2"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-2",
+        "x": 8014,
+        "y": 9810,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-1"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-3",
+        "x": 8205,
+        "y": 9499,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-4"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-4",
+        "x": 10269,
+        "y": 9926,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-3"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-5",
+        "x": 10109,
+        "y": 9799,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-6"
+      },
+      {
+        "id": "cave-main-ne-20-sewers-6",
+        "x": 8875,
+        "y": 8997,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-sewers-5"
+      },
+      {
+        "id": "cave-main-ne-20-vamp-1",
+        "x": 43705,
+        "y": 11370,
+        "z": 0,
+        "label": "Master Vampiress Cave Entrance",
+        "description": "The door leading to this entrance will be locked unless you are playing as Vampiress (you need to talk to the NPC staying in front of the door).",
+        "linkedMarkerId": "cave-main-ne-20-vamp-2"
+      },
+      {
+        "id": "cave-main-ne-20-vamp-2",
+        "x": 44319,
+        "y": 11925,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-vamp-1"
+      },
+      {
+        "id": "cave-main-ne-20-vamp-3",
+        "x": 44496,
+        "y": 11852,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-vamp-4"
+      },
+      {
+        "id": "cave-main-ne-20-vamp-4",
+        "x": 47787,
+        "y": 13803,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-main-ne-20-vamp-3"
+      },
+      {
+        "id": "cave-zhurag-1",
+        "x": 34270,
+        "y": 9586,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-1-inside"
+      },
+      {
+        "id": "cave-zhurag-1-inside",
+        "x": 38379,
+        "y": 12172,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-1"
+      },
+      {
+        "id": "cave-zhurag-2",
+        "x": 33787,
+        "y": 9587,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-2-inside"
+      },
+      {
+        "id": "cave-zhurag-2-inside",
+        "x": 42351,
+        "y": 15465,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-2"
+      },
+      {
+        "id": "cave-zhurag-3",
+        "x": 32819,
+        "y": 9006,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-3-inside"
+      },
+      {
+        "id": "cave-zhurag-3-inside",
+        "x": 29773,
+        "y": 19500,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-3"
+      },
+      {
+        "id": "cave-zhurag-4",
+        "x": 32356,
+        "y": 8769,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-4-inside"
+      },
+      {
+        "id": "cave-zhurag-4-inside",
+        "x": 29006,
+        "y": 18897,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-4"
+      },
+      {
+        "id": "cave-zhurag-5",
+        "x": 32357,
+        "y": 8506,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-5-inside"
+      },
+      {
+        "id": "cave-zhurag-5-inside",
+        "x": 28390,
+        "y": 20745,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-5"
+      },
+      {
+        "id": "cave-zhurag-6",
+        "x": 32753,
+        "y": 8148,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-6-inside"
+      },
+      {
+        "id": "cave-zhurag-6-inside",
+        "x": 12182,
+        "y": 11881,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-6"
+      },
+      {
+        "id": "cave-zhurag-7",
+        "x": 34573,
+        "y": 9798,
+        "z": 0,
+        "label": "Verag-Nar Cave Entrance",
+        "description": "In the campaign, you need to complete the main quest \"The Dams of the Dwarves of Gnarlstat\" to be able to enter the cave.",
+        "linkedMarkerId": "cave-zhurag-7-inside-1"
+      },
+      {
+        "id": "cave-zhurag-7-inside-1",
+        "x": 10429,
+        "y": 7884,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-7"
+      },
+      {
+        "id": "cave-zhurag-7-inside-2",
+        "x": 10395,
+        "y": 7936,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-7-inside-3"
+      },
+      {
+        "id": "cave-zhurag-7-inside-3",
+        "x": 13263,
+        "y": 6899,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-7-inside-2"
+      },
+      {
+        "id": "cave-zhurag-8",
+        "x": 33688,
+        "y": 8647,
+        "z": 0,
+        "label": "Gnarlstat Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-8-inside"
+      },
+      {
+        "id": "cave-zhurag-8-inside",
+        "x": 40012,
+        "y": 11169,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-8"
+      },
+      {
+        "id": "cave-zhurag-9",
+        "x": 33719,
+        "y": 8632,
+        "z": 0,
+        "label": "Gnarlstat Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-9-inside"
+      },
+      {
+        "id": "cave-zhurag-9-inside",
+        "x": 40049,
+        "y": 11150,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-9"
+      },
+      {
+        "id": "cave-zhurag-9-inside-1",
+        "x": 40557,
+        "y": 10772,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-10-inside-1"
+      },
+      {
+        "id": "cave-zhurag-10",
+        "x": 34277,
+        "y": 8815,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-10-inside"
+      },
+      {
+        "id": "cave-zhurag-10-inside",
+        "x": 42376,
+        "y": 12594,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-10"
+      },
+      {
+        "id": "cave-zhurag-10-inside-1",
+        "x": 40935,
+        "y": 12257,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-9-inside-1"
+      },
+      {
+        "id": "cave-zhurag-10-inside-2",
+        "x": 42135,
+        "y": 12017,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-11-inside-1"
+      },
+      {
+        "id": "cave-zhurag-11",
+        "x": 34211,
+        "y": 9213,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": "In the campaign, you need to complete the main quest \"The Dams of the Dwarves of Gnarlstat\" to be able to enter the cave.",
+        "linkedMarkerId": "cave-zhurag-11-inside"
+      },
+      {
+        "id": "cave-zhurag-11-inside",
+        "x": 44152,
+        "y": 13494,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-11"
+      },
+      {
+        "id": "cave-zhurag-11-inside-1",
+        "x": 45458,
+        "y": 12872,
+        "z": 0,
+        "label": "Cave Entrance",
+        "description": null,
+        "linkedMarkerId": "cave-zhurag-10-inside-2"
+      },
+      {
+        "id": "cave-haven-1",
+        "x": 27129,
+        "y": 12163,
+        "z": 1,
+        "label": "Haven Isle Portal Room",
+        "description": null,
+        "linkedMarkerId": "cave-haven-1-inside"
+      },
+      {
+        "id": "cave-haven-1-inside",
+        "x": 11154,
+        "y": 15686,
+        "z": 0,
+        "label": "To Haven Isle",
+        "description": null,
+        "linkedMarkerId": "cave-haven-1"
+      }
+    ]
+  }
+}

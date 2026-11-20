@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/tiles/
+data/uploads/
+data/exports/
+data/*.bin
+tools/sacred-map-probe/bin/
+tools/sacred-map-probe/*.obj
+*.bak
+

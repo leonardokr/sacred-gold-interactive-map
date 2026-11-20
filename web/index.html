@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sacred Gold - Mapa Interativo de Ancaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <h1 class="app-title">Sacred Gold</h1>
+      <span class="app-subtitle">Mapa Interativo de Ancaria</span>
+    </div>
+
+    <div class="header-center">
+      <div class="save-selector-box">
+        <label for="select-save">Save Ativo:</label>
+        <select id="select-save"></select>
+        <button id="btn-refresh-save" title="Reescanear pasta de saves">Atualizar</button>
+        <button id="btn-upload-save" title="Enviar arquivo de save .PAK">Enviar Save</button>
+        <button id="btn-open-editor" title="Editar e exportar uma copia do save">Editor</button>
+        <button id="btn-live-mode" title="Usar a telemetria do mod em vez do save">Ao vivo</button>
+        <input type="file" id="input-file-upload" accept=".PAK,.pak" style="display: none;">
+      </div>
+
+      <div class="hero-badge" id="hero-badge">
+        <span class="hero-name" id="badge-name">-</span>
+        <span class="hero-details" id="badge-details">-</span>
+        <span class="hero-explored" id="badge-explored">0% explorado</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <input type="text" id="input-search" placeholder="Buscar quest, local ou chefe...">
+      <button id="btn-toggle-sidebar" class="btn-icon">Filtros</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">
+        <h3>Quests</h3>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-quests-completed" checked>
+          <span class="color-dot dot-completed"></span>
+          <span>Concluidas (<span id="count-quests-completed">0</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-quests-active" checked>
+          <span class="color-dot dot-active"></span>
+          <span>Em Andamento (<span id="count-quests-active">0</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-quests-available" checked>
+          <span class="color-dot dot-available"></span>
+          <span>Nao Iniciadas (<span id="count-quests-available">0</span>)</span>
+        </label>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Camadas de Jogo</h3>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-fog" checked>
+          Nevoa de Guerra (Save)
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-player" checked>
+          Posicao do Jogador
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-regions">
+          Regioes
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-region-labels">
+          Nomes das regioes
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-portals" checked>
+          <span>Portais de Teletransporte (<span id="count-portals">0</span>/20)</span>
+        </label>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Pontos de Interesse</h3>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-dragons" checked>
+          <span>Dragoes (<span id="count-dragons">10</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-bosses" checked>
+          <span>Chefes de Regiao (<span id="count-bosses">10</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-bounties" checked>
+          <span>Alvos de Recompensa (<span id="count-bounties">21</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-caves">
+          <span>Cavernas e Calaboucos (<span id="count-caves">389</span>)</span>
+        </label>
+        <label class="filter-item">
+          <input type="checkbox" id="chk-chests">
+          <span>Baus Pessoais / Stash (<span id="count-chests">43</span>)</span>
+        </label>
+      </div>
+
+      <div class="sidebar-section search-results" id="search-results-box" style="display: none;">
+        <h3>Resultados da Busca</h3>
+        <ul id="search-results-list"></ul>
+      </div>
+    </aside>
+
+    <div class="map-viewport" id="map-viewport">
+      <div class="live-status hidden" id="live-status">
+        <span class="live-status-dot"></span>
+        <div>
+          <strong id="live-status-title">Modo ao vivo</strong>
+          <span id="live-status-message">Verificando o jogo...</span>
+        </div>
+      </div>
+      <canvas id="map-canvas"></canvas>
+
+      <div class="map-controls">
+        <button id="btn-zoom-in" title="Aproximar">+</button>
+        <button id="btn-zoom-out" title="Afastar">-</button>
+        <button id="btn-center-player" title="Centralizar no Jogador">Heroi</button>
+        <button id="btn-reset-view" title="Visao Geral">Reset</button>
+      </div>
+
+      <div class="map-coords" id="map-coords">
+        X: 0 | Y: 0
+      </div>
+
+      <div class="marker-popup" id="marker-popup" style="display: none;">
+        <button class="popup-close" id="popup-close">&times;</button>
+        <div class="popup-category" id="popup-category"></div>
+        <h4 class="popup-title" id="popup-title"></h4>
+        <div class="popup-status" id="popup-status"></div>
+        <p class="popup-desc" id="popup-desc"></p>
+        <div class="popup-coords" id="popup-coords"></div>
+        <button type="button" id="btn-popup-teleport" class="popup-teleport">Teleportar para ca</button>
+      </div>
+    </div>
+
+    <aside class="editor-panel hidden" id="editor-panel">
+      <div class="editor-header">
+        <div>
+          <h2>Editor de Save</h2>
+          <span id="editor-source">Nenhum save</span>
+        </div>
+        <button id="btn-close-editor" class="editor-close">&times;</button>
+      </div>
+      <div class="editor-body">
+        <div class="editor-grid">
+          <label>Nome<input id="edit-name" type="text" maxlength="31"></label>
+          <label>Classe<select id="edit-class"></select></label>
+          <label>Nivel<input id="edit-level" type="number" min="1" max="216"></label>
+          <label>Experiencia<input id="edit-experience" type="number" min="0"></label>
+          <label>Ouro<input id="edit-gold" type="number" min="0"></label>
+          <label>Pontos de atributo<input id="edit-stat-points" type="number" min="0"></label>
+          <label>Pontos de pericia<input id="edit-skill-points" type="number" min="0"></label>
+          <label>Dificuldade liberada<select id="edit-difficulty"></select></label>
+        </div>
+
+        <section class="editor-section">
+          <h3>Atributos</h3>
+          <div class="editor-grid" id="editor-attributes"></div>
+        </section>
+        <section class="editor-section">
+          <h3>Pericias</h3>
+          <div class="editor-list" id="editor-skills"></div>
+        </section>
+        <section class="editor-section">
+          <h3>Artes de combate</h3>
+          <div class="editor-add-row">
+            <select id="editor-add-art-select"></select>
+            <button id="btn-add-combat-art">Adicionar</button>
+          </div>
+          <div class="editor-list" id="editor-combat-arts"></div>
+        </section>
+        <section class="editor-section">
+          <h3>Portais de teletransporte</h3>
+          <div class="editor-portal-actions">
+            <button type="button" id="btn-portals-all">Ativar todos</button>
+            <button type="button" id="btn-portals-none" class="secondary">Desativar todos</button>
+          </div>
+          <div id="editor-portals" class="editor-portal-grid"></div>
+          <div id="editor-portals-note" class="editor-note hidden">Este arquivo nao possui dados globais de portais.</div>
+        </section>
+        <section class="editor-section">
+          <h3>Nevoa de guerra</h3>
+          <p>A alteracao sera aplicada ao salvar. A opcao "Manter como esta" nao modifica a exploracao atual.</p>
+          <select id="edit-fog-action">
+            <option value="keep">Manter como esta</option>
+            <option value="reveal_surface">Revelar continente</option>
+            <option value="reveal_interiors">Revelar interiores e masmorras</option>
+            <option value="reveal_all">Revelar mapa inteiro</option>
+            <option value="hide_all">Ocultar tudo novamente</option>
+          </select>
+        </section>
+        <section class="editor-section">
+          <h3>Teleporte</h3>
+          <p>Escolha um ponto no mapa. A altura atual do heroi sera preservada.</p>
+          <button id="btn-pick-teleport">Escolher destino no mapa</button>
+          <button id="btn-clear-teleport" class="secondary">Limpar</button>
+          <div id="teleport-summary" class="editor-note">Nenhum destino selecionado.</div>
+        </section>
+      </div>
+      <div class="editor-footer">
+        <div id="editor-status" class="editor-note">O save original nao sera alterado.</div>
+        <button id="btn-save-direct" title="Cria um backup e salva diretamente na pasta do jogo">Salvar</button>
+        <button id="btn-export-save">Salvar como...</button>
+        <a id="editor-download" class="download-link hidden">Baixar exportacao</a>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
